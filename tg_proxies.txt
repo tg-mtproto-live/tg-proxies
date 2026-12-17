@@ -1,806 +1,806 @@
 KiberVPN — Рабочие прокси для Telegram (200 подтверждённых)
-Обновлено: 16.12.2026 23:39:29 | Этап 1 (TCP): 1677/1680 | Этап 2 (MTProto + скорость): 200
+Обновлено: 17.12.2026 12:51:15 | Этап 1 (TCP): 1646/1646 | Этап 2 (MTProto + скорость): 200
 Уровни: Быстрые (<=350 ms, >=10 КБ/с): 0 | Средние (<=750 ms, >=6 КБ/с): 0 | Медленные: 200
 Сканирование: прямой интернет (без VPN и без прокси-цепочек)
 ============================================================================
 
 --- Уровень 3: Медленные ---
-1. [406 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.11&port=8443&secret=ee6dfbca19c79d8962f0357e47140cdbdc706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.11&port=8443&secret=ee6dfbca19c79d8962f0357e47140cdbdc706574726f766963682e7275
-
-2. [407 ms | 0.3 КБ/с | FakeTLS | ams2.tlgfast.com]
-   tg://proxy?server=51.158.213.119&port=443&secret=ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d
-   https://t.me/proxy?server=51.158.213.119&port=443&secret=ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d
-
-3. [409 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.94.51&port=8443&secret=ee66209693c31923590235bff3baec4bc164726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.51&port=8443&secret=ee66209693c31923590235bff3baec4bc164726976652e676f6f676c652e636f6d
-
-4. [411 ms | 0.3 КБ/с | FakeTLS | legato86.quietfjord.click]
-   tg://proxy?server=135.126.94.51&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd206c656761746f38362e7175696574666a6f72642e636c69636b
-   https://t.me/proxy?server=135.126.94.51&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd206c656761746f38362e7175696574666a6f72642e636c69636b
-
-5. [412 ms | 0.3 КБ/с | FakeTLS | mide77.mosswren.vip]
-   tg://proxy?server=135.126.94.120&port=443&secret=ee899032aa75159cc1d735f15e7a0e3a6e6d69646537372e6d6f73737772656e2e766970
-   https://t.me/proxy?server=135.126.94.120&port=443&secret=ee899032aa75159cc1d735f15e7a0e3a6e6d69646537372e6d6f73737772656e2e766970
-
-6. [412 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.203&port=443&secret=eef0320f3c11af5df64664fb1d33d39b47706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.203&port=443&secret=eef0320f3c11af5df64664fb1d33d39b47706574726f766963682e7275
-
-7. [413 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=193.23.213.22&port=443&secret=eedad4fc60aabecc567152a79c62cd867964726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=193.23.213.22&port=443&secret=eedad4fc60aabecc567152a79c62cd867964726976652e676f6f676c652e636f6d
-
-8. [414 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
-   tg://proxy?server=135.126.94.254&port=8443&secret=eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275
-   https://t.me/proxy?server=135.126.94.254&port=8443&secret=eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275
-
-9. [414 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.60&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.60&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275
-
-10. [416 ms | 0.3 КБ/с | FakeTLS | lotoka28.copperwren.click]
-   tg://proxy?server=135.126.94.4&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6c6f746f6b6132382e636f707065727772656e2e636c69636b
-   https://t.me/proxy?server=135.126.94.4&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6c6f746f6b6132382e636f707065727772656e2e636c69636b
-
-11. [417 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.95.9&port=443&secret=ee43b48df152c2246a45ec2f88ea52877264726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.95.9&port=443&secret=ee43b48df152c2246a45ec2f88ea52877264726976652e676f6f676c652e636f6d
-
-12. [418 ms | 0.3 КБ/с | FakeTLS | tomide93.copperwren.click]
-   tg://proxy?server=135.126.94.4&port=443&secret=ee214011ba04108a7b1836df3a5e918b3b746f6d69646539332e636f707065727772656e2e636c69636b
-   https://t.me/proxy?server=135.126.94.4&port=443&secret=ee214011ba04108a7b1836df3a5e918b3b746f6d69646539332e636f707065727772656e2e636c69636b
-
-13. [418 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
-   tg://proxy?server=135.126.94.85&port=8443&secret=eee788e53ce009b9fbd93be151fb3c966762726f777365722e79616e6465782e7275
-   https://t.me/proxy?server=135.126.94.85&port=8443&secret=eee788e53ce009b9fbd93be151fb3c966762726f777365722e79616e6465782e7275
-
-14. [419 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.98&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.98&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-
-15. [420 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.62&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.62&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-
-16. [420 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=193.23.212.37&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
-   https://t.me/proxy?server=193.23.212.37&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
-
-17. [421 ms | 0.3 КБ/с | FakeTLS | www.google.com]
-   tg://proxy?server=135.126.94.18&port=443&secret=eef51b5a3dd329c0e6057f1944000cf6af7777772e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.18&port=443&secret=eef51b5a3dd329c0e6057f1944000cf6af7777772e676f6f676c652e636f6d
-
-18. [421 ms | 0.3 КБ/с | FakeTLS | visu82.tidalbirch.sbs]
-   tg://proxy?server=135.126.94.4&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e57669737538322e746964616c62697263682e736273
-   https://t.me/proxy?server=135.126.94.4&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e57669737538322e746964616c62697263682e736273
-
-19. [423 ms | 0.3 КБ/с | FakeTLS | work.mishutkin.click]
-   tg://proxy?server=193.23.212.229&port=443&secret=ee61947a32dca6f584a2772676b4b46924776f726b2e6d69736875746b696e2e636c69636b
-   https://t.me/proxy?server=193.23.212.229&port=443&secret=ee61947a32dca6f584a2772676b4b46924776f726b2e6d69736875746b696e2e636c69636b
-
-20. [425 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.121&port=8443&secret=eea02849a55daccdc7f7a05691b7ef7cd1706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.121&port=8443&secret=eea02849a55daccdc7f7a05691b7ef7cd1706574726f766963682e7275
-
-21. [426 ms | 0.3 КБ/с | FakeTLS | lelode97.tidelark.cc]
-   tg://proxy?server=135.126.94.4&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6c656c6f646539372e746964656c61726b2e6363
-   https://t.me/proxy?server=135.126.94.4&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6c656c6f646539372e746964656c61726b2e6363
-
-22. [427 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.188&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.188&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-
-23. [427 ms | 0.3 КБ/с | FakeTLS | polo57.quietfjord.click]
-   tg://proxy?server=135.126.94.49&port=443&secret=ee14697011e0c73f03e95d7b6919a2252b706f6c6f35372e7175696574666a6f72642e636c69636b
-   https://t.me/proxy?server=135.126.94.49&port=443&secret=ee14697011e0c73f03e95d7b6919a2252b706f6c6f35372e7175696574666a6f72642e636c69636b
-
-24. [427 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
-   tg://proxy?server=135.126.94.85&port=8443&secret=ee302cabde68f0b8c57ca48b73072cd27662726f777365722e79616e6465782e7275
-   https://t.me/proxy?server=135.126.94.85&port=8443&secret=ee302cabde68f0b8c57ca48b73072cd27662726f777365722e79616e6465782e7275
-
-25. [428 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.4&port=8443&secret=eeae5ab45be1bccbba85eec21085b2fd20706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.4&port=8443&secret=eeae5ab45be1bccbba85eec21085b2fd20706574726f766963682e7275
-
-26. [428 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.94.4&port=443&secret=ee94989d74ad055391384d92c3c773c8d264726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.4&port=443&secret=ee94989d74ad055391384d92c3c773c8d264726976652e676f6f676c652e636f6d
-
-27. [429 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.136&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.136&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-
-28. [430 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.94.136&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.136&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-
-29. [431 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.70&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.70&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-
-30. [431 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=193.23.212.187&port=443&secret=eea767a7821af88983492880c0752e434264726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=193.23.212.187&port=443&secret=eea767a7821af88983492880c0752e434264726976652e676f6f676c652e636f6d
-
-31. [432 ms | 0.3 КБ/с | FakeTLS | r6.proxynet.one]
-   tg://proxy?server=135.126.94.177&port=443&secret=ee3fc72ed17c28906605f2d5bf78122cd772362e70726f78796e65742e6f6e65
-   https://t.me/proxy?server=135.126.94.177&port=443&secret=ee3fc72ed17c28906605f2d5bf78122cd772362e70726f78796e65742e6f6e65
-
-32. [434 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.251&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.251&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-
-33. [434 ms | 0.3 КБ/с | FakeTLS | www.prxtg.top]
-   tg://proxy?server=193.23.212.187&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
-   https://t.me/proxy?server=193.23.212.187&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
-
-34. [435 ms | 0.3 КБ/с | FakeTLS | neny42.tidelark.cc]
-   tg://proxy?server=135.126.94.121&port=443&secret=ee899032aa75159cc1d735f15e7a0e3a6e6e656e7934322e746964656c61726b2e6363
-   https://t.me/proxy?server=135.126.94.121&port=443&secret=ee899032aa75159cc1d735f15e7a0e3a6e6e656e7934322e746964656c61726b2e6363
-
-35. [435 ms | 0.3 КБ/с | FakeTLS | boost.webproxy.lol]
-   tg://proxy?server=135.126.94.22&port=443&secret=ee61a214279f303f07c536ce7a8228e4c5626f6f73742e77656270726f78792e6c6f6c
-   https://t.me/proxy?server=135.126.94.22&port=443&secret=ee61a214279f303f07c536ce7a8228e4c5626f6f73742e77656270726f78792e6c6f6c
-
-36. [435 ms | 0.3 КБ/с | FakeTLS | vima74.tidelark.cc]
-   tg://proxy?server=135.126.94.49&port=443&secret=ee14697011e0c73f03e95d7b6919a2252b76696d6137342e746964656c61726b2e6363
-   https://t.me/proxy?server=135.126.94.49&port=443&secret=ee14697011e0c73f03e95d7b6919a2252b76696d6137342e746964656c61726b2e6363
-
-37. [435 ms | 0.3 КБ/с | FakeTLS | sulo34.mosswren.vip]
-   tg://proxy?server=191.44.90.158&port=443&secret=ee920a4026fcc79354d87c30db9280e57873756c6f33342e6d6f73737772656e2e766970
-   https://t.me/proxy?server=191.44.90.158&port=443&secret=ee920a4026fcc79354d87c30db9280e57873756c6f33342e6d6f73737772656e2e766970
-
-38. [436 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.126&port=8443&secret=ee375ea1c51c7006b9c3276f31e9f792b2706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.126&port=8443&secret=ee375ea1c51c7006b9c3276f31e9f792b2706574726f766963682e7275
-
-39. [436 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.253&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.253&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-
-40. [436 ms | 0.3 КБ/с | FakeTLS | pokany41.saltfern.xyz]
-   tg://proxy?server=135.126.94.49&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd20706f6b616e7934312e73616c746665726e2e78797a
-   https://t.me/proxy?server=135.126.94.49&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd20706f6b616e7934312e73616c746665726e2e78797a
-
-41. [436 ms | 0.3 КБ/с | FakeTLS | ripo43.mosswren.vip]
-   tg://proxy?server=193.23.212.229&port=443&secret=eecd7b5204a28b47f7cc34c673574336087269706f34332e6d6f73737772656e2e766970
-   https://t.me/proxy?server=193.23.212.229&port=443&secret=eecd7b5204a28b47f7cc34c673574336087269706f34332e6d6f73737772656e2e766970
-
-42. [437 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.136&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.136&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-
-43. [437 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
-   tg://proxy?server=135.126.94.175&port=8443&secret=ee302cabde68f0b8c57ca48b73072cd27662726f777365722e79616e6465782e7275
-   https://t.me/proxy?server=135.126.94.175&port=8443&secret=ee302cabde68f0b8c57ca48b73072cd27662726f777365722e79616e6465782e7275
-
-44. [437 ms | 0.3 КБ/с | FakeTLS | sumi59.mosswren.vip]
-   tg://proxy?server=193.23.213.134&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd2073756d6935392e6d6f73737772656e2e766970
-   https://t.me/proxy?server=193.23.213.134&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd2073756d6935392e6d6f73737772656e2e766970
-
-45. [438 ms | 0.3 КБ/с | FakeTLS | male61.birchquay.xyz]
-   tg://proxy?server=135.126.94.121&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56d616c6536312e6269726368717561792e78797a
-   https://t.me/proxy?server=135.126.94.121&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56d616c6536312e6269726368717561792e78797a
-
-46. [439 ms | 0.3 КБ/с | FakeTLS | avito.ru]
-   tg://proxy?server=193.23.212.107&port=443&secret=ee4de8688eb87423566f7282cf0fa95452617669746f2e7275
-   https://t.me/proxy?server=193.23.212.107&port=443&secret=ee4de8688eb87423566f7282cf0fa95452617669746f2e7275
-
-47. [439 ms | 0.3 КБ/с | FakeTLS | biscotti.yektanet.com]
-   tg://proxy?server=193.23.212.14&port=4515&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d
-   https://t.me/proxy?server=193.23.212.14&port=4515&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d
-
-48. [439 ms | 0.3 КБ/с | FakeTLS | box.telehelp.one]
-   tg://proxy?server=193.23.213.22&port=443&secret=eea0796123f78c71a68307fb34e13884b1626f782e74656c6568656c702e6f6e65
-   https://t.me/proxy?server=193.23.213.22&port=443&secret=eea0796123f78c71a68307fb34e13884b1626f782e74656c6568656c702e6f6e65
-
-49. [440 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.11&port=8443&secret=ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.11&port=8443&secret=ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275
-
-50. [440 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=193.23.212.161&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=193.23.212.161&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d
-
-51. [441 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.123&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.123&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-
-52. [441 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.94.62&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.62&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-
-53. [442 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.175&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.175&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9706574726f766963682e7275
-
-54. [442 ms | 0.3 КБ/с | FakeTLS | ozon.ru]
-   tg://proxy?server=135.126.94.85&port=8443&secret=eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.85&port=8443&secret=eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275
-
-55. [443 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.188&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.188&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-
-56. [443 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.203&port=443&secret=eea69ae64f46bab452c1cc0792c880af19706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.203&port=443&secret=eea69ae64f46bab452c1cc0792c880af19706574726f766963682e7275
-
-57. [443 ms | 0.3 КБ/с | FakeTLS | makama85.mosswren.vip]
-   tg://proxy?server=135.126.94.223&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56d616b616d6138352e6d6f73737772656e2e766970
-   https://t.me/proxy?server=135.126.94.223&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56d616b616d6138352e6d6f73737772656e2e766970
-
-58. [443 ms | 0.3 КБ/с | FakeTLS | logato78.tidelark.cc]
-   tg://proxy?server=135.126.94.4&port=443&secret=eeb0a621aecd97816306c197d21a8bf47b6c6f6761746f37382e746964656c61726b2e6363
-   https://t.me/proxy?server=135.126.94.4&port=443&secret=eeb0a621aecd97816306c197d21a8bf47b6c6f6761746f37382e746964656c61726b2e6363
-
-59. [444 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.94.49&port=8443&secret=ee603576a34f4df9f5a5668a3c1723de5964726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.49&port=8443&secret=ee603576a34f4df9f5a5668a3c1723de5964726976652e676f6f676c652e636f6d
-
-60. [445 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.94.136&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.136&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-
-61. [445 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.94.177&port=443&secret=ee891ce9e0f5fc9fb12e2439fa002d173864726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.177&port=443&secret=ee891ce9e0f5fc9fb12e2439fa002d173864726976652e676f6f676c652e636f6d
-
-62. [446 ms | 0.3 КБ/с | FakeTLS | harbor-9x4k-slate-68.matialz.ir]
-   tg://proxy?server=185.126.219.86&port=8880&secret=ee1a0aa749f0f5e8b09db4a4bec06371b3686172626f722d3978346b2d736c6174652d36382e6d617469616c7a2e6972
-   https://t.me/proxy?server=185.126.219.86&port=8880&secret=ee1a0aa749f0f5e8b09db4a4bec06371b3686172626f722d3978346b2d736c6174652d36382e6d617469616c7a2e6972
-
-63. [446 ms | 0.3 КБ/с | FakeTLS | mt15.telehelp.one]
-   tg://proxy?server=193.23.213.22&port=443&secret=ee4f83bc0350eb3a47a78878a1eaa18eab6d7431352e74656c6568656c702e6f6e65
-   https://t.me/proxy?server=193.23.213.22&port=443&secret=ee4f83bc0350eb3a47a78878a1eaa18eab6d7431352e74656c6568656c702e6f6e65
-
-64. [447 ms | 0.3 КБ/с | FakeTLS | lomavi84.mosswren.vip]
-   tg://proxy?server=135.126.94.223&port=443&secret=ee24c8636b7e946779a023ee708370719b6c6f6d61766938342e6d6f73737772656e2e766970
-   https://t.me/proxy?server=135.126.94.223&port=443&secret=ee24c8636b7e946779a023ee708370719b6c6f6d61766938342e6d6f73737772656e2e766970
-
-65. [447 ms | 0.3 КБ/с | FakeTLS | nypo47.tidelark.cc]
-   tg://proxy?server=135.126.94.51&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56e79706f34372e746964656c61726b2e6363
-   https://t.me/proxy?server=135.126.94.51&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56e79706f34372e746964656c61726b2e6363
-
-66. [447 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.94.62&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.62&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-
-67. [447 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=193.23.212.187&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=193.23.212.187&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
-
-68. [448 ms | 0.3 КБ/с | FakeTLS | feed.telehelp.one]
-   tg://proxy?server=135.126.94.22&port=443&secret=eef22675c689a74cb5ae135bd0732ee614666565642e74656c6568656c702e6f6e65
-   https://t.me/proxy?server=135.126.94.22&port=443&secret=eef22675c689a74cb5ae135bd0732ee614666565642e74656c6568656c702e6f6e65
-
-69. [448 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.253&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.253&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-
-70. [448 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.49&port=8443&secret=ee899032aa75159cc1d735f15e7a0e3a6e706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.49&port=8443&secret=ee899032aa75159cc1d735f15e7a0e3a6e706574726f766963682e7275
-
-71. [448 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=191.44.90.11&port=443&secret=eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=191.44.90.11&port=443&secret=eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d
-
-72. [448 ms | 0.3 КБ/с | FakeTLS | mt13.telehelp.one]
-   tg://proxy?server=193.23.212.119&port=443&secret=ee9799beab7d91add246dcaeb27dd698f26d7431332e74656c6568656c702e6f6e65
-   https://t.me/proxy?server=193.23.212.119&port=443&secret=ee9799beab7d91add246dcaeb27dd698f26d7431332e74656c6568656c702e6f6e65
-
-73. [448 ms | 0.3 КБ/с | FakeTLS | beacon.silkgalaxy.click]
-   tg://proxy?server=193.23.212.250&port=8443&secret=eee13a3b48b7128c8f851c975cf595afd5626561636f6e2e73696c6b67616c6178792e636c69636b
-   https://t.me/proxy?server=193.23.212.250&port=8443&secret=eee13a3b48b7128c8f851c975cf595afd5626561636f6e2e73696c6b67616c6178792e636c69636b
-
-74. [450 ms | 0.3 КБ/с | FakeTLS | avito.ru]
-   tg://proxy?server=135.126.94.126&port=8443&secret=eea642c4bcbaceb5aa415464da57a03a37617669746f2e7275
-   https://t.me/proxy?server=135.126.94.126&port=8443&secret=eea642c4bcbaceb5aa415464da57a03a37617669746f2e7275
-
-75. [450 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.136&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.136&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-
-76. [450 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.203&port=8443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.203&port=8443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275
-
-77. [450 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.94.5&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.5&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-
-78. [450 ms | 0.3 КБ/с | FakeTLS | harbor-9x4k-slate-68.matialz.ir]
-   tg://proxy?server=185.126.219.86&port=8880&secret=ee1a0aa749f0f5e8b09db4a4bec06371b3686172626f722d3978346b2d736c6174652d36382e6d617469616c7a2e6972
-   https://t.me/proxy?server=185.126.219.86&port=8880&secret=ee1a0aa749f0f5e8b09db4a4bec06371b3686172626f722d3978346b2d736c6174652d36382e6d617469616c7a2e6972
-
-79. [450 ms | 0.3 КБ/с | FakeTLS | dus.proxynet.one]
-   tg://proxy?server=193.23.212.202&port=443&secret=ee2f88afee8cb65d27019af8ff8a1f592e6475732e70726f78796e65742e6f6e65
-   https://t.me/proxy?server=193.23.212.202&port=443&secret=ee2f88afee8cb65d27019af8ff8a1f592e6475732e70726f78796e65742e6f6e65
-
-80. [451 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.203&port=8443&secret=eea69ae64f46bab452c1cc0792c880af19706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.203&port=8443&secret=eea69ae64f46bab452c1cc0792c880af19706574726f766963682e7275
-
-81. [451 ms | 0.3 КБ/с | FakeTLS | rubygalaxy.kelpmoor.xyz]
-   tg://proxy?server=135.126.94.63&port=443&secret=ee2a72fc96a918d760d68fa48783cb17fe7275627967616c6178792e6b656c706d6f6f722e78797a
-   https://t.me/proxy?server=135.126.94.63&port=443&secret=ee2a72fc96a918d760d68fa48783cb17fe7275627967616c6178792e6b656c706d6f6f722e78797a
-
-82. [452 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
-   tg://proxy?server=135.126.94.191&port=443&secret=ee2a72fc96a918d760d68fa48783cb17fe62726f777365722e79616e6465782e7275
-   https://t.me/proxy?server=135.126.94.191&port=443&secret=ee2a72fc96a918d760d68fa48783cb17fe62726f777365722e79616e6465782e7275
-
-83. [452 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=193.23.212.119&port=443&secret=ee6dd72a6f4ad06b2439db0389237e417364726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=193.23.212.119&port=443&secret=ee6dd72a6f4ad06b2439db0389237e417364726976652e676f6f676c652e636f6d
-
-84. [453 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.121&port=443&secret=ee4abe44348ba405ac59448f7f9fe6353c706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.121&port=443&secret=ee4abe44348ba405ac59448f7f9fe6353c706574726f766963682e7275
-
-85. [453 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.253&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.253&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-
-86. [453 ms | 0.3 КБ/с | FakeTLS | avito.ru]
-   tg://proxy?server=135.126.94.254&port=8443&secret=ee7f5e771494e85b136c03fd8ed176b77b617669746f2e7275
-   https://t.me/proxy?server=135.126.94.254&port=8443&secret=ee7f5e771494e85b136c03fd8ed176b77b617669746f2e7275
-
-87. [453 ms | 0.3 КБ/с | FakeTLS | ozon.ru]
-   tg://proxy?server=135.126.94.254&port=443&secret=ee7f5e771494e85b136c03fd8ed176b77b6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.254&port=443&secret=ee7f5e771494e85b136c03fd8ed176b77b6f7a6f6e2e7275
-
-88. [453 ms | 0.3 КБ/с | FakeTLS | oasispalm.dornavolt.com]
-   tg://proxy?server=135.126.94.55&port=8443&secret=eeb32a4da1a52cd42d3de28cae63312e456f6173697370616c6d2e646f726e61766f6c742e636f6d
-   https://t.me/proxy?server=135.126.94.55&port=8443&secret=eeb32a4da1a52cd42d3de28cae63312e456f6173697370616c6d2e646f726e61766f6c742e636f6d
-
-89. [453 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.62&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.62&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-
-90. [454 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.121&port=8443&secret=eea02849a55daccdc7f7a05691b7ef7cd1706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.121&port=8443&secret=eea02849a55daccdc7f7a05691b7ef7cd1706574726f766963682e7275
-
-91. [454 ms | 0.3 КБ/с | FakeTLS | ozon.ru]
-   tg://proxy?server=135.126.94.254&port=8443&secret=ee1b23e2b8b77686e9178974a63cef7b786f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.254&port=8443&secret=ee1b23e2b8b77686e9178974a63cef7b786f7a6f6e2e7275
-
-92. [454 ms | 0.3 КБ/с | FakeTLS | sage.velvetwindow.cc]
-   tg://proxy?server=135.126.94.28&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94736167652e76656c76657477696e646f772e6363
-   https://t.me/proxy?server=135.126.94.28&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94736167652e76656c76657477696e646f772e6363
-
-93. [454 ms | 0.3 КБ/с | FakeTLS | neka57.mossharbor.xyz]
-   tg://proxy?server=135.126.94.4&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6e656b6135372e6d6f7373686172626f722e78797a
-   https://t.me/proxy?server=135.126.94.4&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6e656b6135372e6d6f7373686172626f722e78797a
-
-94. [454 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.94.62&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.62&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-
-95. [455 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.126&port=443&secret=ee9c38052c4750fa1cf98a9391caf3eb24706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.126&port=443&secret=ee9c38052c4750fa1cf98a9391caf3eb24706574726f766963682e7275
-
-96. [455 ms | 0.3 КБ/с | FakeTLS | avito.ru]
-   tg://proxy?server=135.126.94.126&port=443&secret=ee8a22a2efc31d03cfe33e7dc2abb809db617669746f2e7275
-   https://t.me/proxy?server=135.126.94.126&port=443&secret=ee8a22a2efc31d03cfe33e7dc2abb809db617669746f2e7275
-
-97. [455 ms | 0.3 КБ/с | FakeTLS | ozon.ru]
-   tg://proxy?server=135.126.94.175&port=443&secret=ee8a22a2efc31d03cfe33e7dc2abb809db6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.175&port=443&secret=ee8a22a2efc31d03cfe33e7dc2abb809db6f7a6f6e2e7275
-
-98. [455 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.49&port=8443&secret=eeb26dd44a039e6125d490c0aeaa262559786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.49&port=8443&secret=eeb26dd44a039e6125d490c0aeaa262559786170692e6f7a6f6e2e7275
-
-99. [456 ms | 0.3 КБ/с | FakeTLS | gavi88.mosswren.vip]
-   tg://proxy?server=193.23.213.134&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56761766938382e6d6f73737772656e2e766970
-   https://t.me/proxy?server=193.23.213.134&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56761766938382e6d6f73737772656e2e766970
-
-100. [456 ms | 0.3 КБ/с | FakeTLS | warp.webproxy.lol]
-   tg://proxy?server=193.23.213.67&port=443&secret=eecdd352e63c109299dc978b4e94fc4897776172702e77656270726f78792e6c6f6c
-   https://t.me/proxy?server=193.23.213.67&port=443&secret=eecdd352e63c109299dc978b4e94fc4897776172702e77656270726f78792e6c6f6c
-
-101. [457 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.175&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.175&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c706574726f766963682e7275
-
-102. [457 ms | 0.3 КБ/с | FakeTLS | kasu10.tidelark.cc]
-   tg://proxy?server=135.126.94.49&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56b61737531302e746964656c61726b2e6363
-   https://t.me/proxy?server=135.126.94.49&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56b61737531302e746964656c61726b2e6363
-
-103. [457 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.95.125&port=443&secret=ee477ccce74a28c13a2ef6ec9e01510c3164726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.95.125&port=443&secret=ee477ccce74a28c13a2ef6ec9e01510c3164726976652e676f6f676c652e636f6d
-
-104. [457 ms | 0.3 КБ/с | FakeTLS | mobile.prxtg.top]
-   tg://proxy?server=193.23.213.86&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
-   https://t.me/proxy?server=193.23.213.86&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
-
-105. [458 ms | 0.3 КБ/с | FakeTLS | avito.ru]
-   tg://proxy?server=135.126.94.126&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275
-   https://t.me/proxy?server=135.126.94.126&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275
-
-106. [458 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.175&port=443&secret=ee4b23f8b79c6cf5f0edd3030c5e9acca2706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.175&port=443&secret=ee4b23f8b79c6cf5f0edd3030c5e9acca2706574726f766963682e7275
-
-107. [459 ms | 0.3 КБ/с | FakeTLS | onyx.silkgalaxy.click]
-   tg://proxy?server=135.126.94.86&port=8443&secret=ee33533a05e7be2f20824c163f61985faa6f6e79782e73696c6b67616c6178792e636c69636b
-   https://t.me/proxy?server=135.126.94.86&port=8443&secret=ee33533a05e7be2f20824c163f61985faa6f6e79782e73696c6b67616c6178792e636c69636b
-
-108. [459 ms | 0.3 КБ/с | FakeTLS | cedar.brenktech.com]
+1. [351 ms | 0.3 КБ/с | FakeTLS | brookcrystal.dornavolt.com]
+   tg://proxy?server=135.126.94.124&port=8443&secret=ee3594e6131ded81a08d2db4656f79655562726f6f6b6372797374616c2e646f726e61766f6c742e636f6d
+   https://t.me/proxy?server=135.126.94.124&port=8443&secret=ee3594e6131ded81a08d2db4656f79655562726f6f6b6372797374616c2e646f726e61766f6c742e636f6d
+
+2. [354 ms | 0.3 КБ/с | FakeTLS | orbit.brenktech.com]
+   tg://proxy?server=135.126.94.136&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6f726269742e6272656e6b746563682e636f6d
+   https://t.me/proxy?server=135.126.94.136&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6f726269742e6272656e6b746563682e636f6d
+
+3. [360 ms | 0.3 КБ/с | FakeTLS | w2s1.wrentrail.cfd]
+   tg://proxy?server=135.126.94.7&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b56773273312e7772656e747261696c2e636664
+   https://t.me/proxy?server=135.126.94.7&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b56773273312e7772656e747261696c2e636664
+
+4. [361 ms | 0.3 КБ/с | FakeTLS | beacon.silkgalaxy.click]
+   tg://proxy?server=135.126.94.86&port=8443&secret=eee13a3b48b7128c8f851c975cf595afd5626561636f6e2e73696c6b67616c6178792e636c69636b
+   https://t.me/proxy?server=135.126.94.86&port=8443&secret=eee13a3b48b7128c8f851c975cf595afd5626561636f6e2e73696c6b67616c6178792e636c69636b
+
+5. [361 ms | 0.3 КБ/с | FakeTLS | cedar.brenktech.com]
    tg://proxy?server=135.126.94.98&port=8443&secret=eea0ab0c4fecabe69d1f332d42db7ebcdf63656461722e6272656e6b746563682e636f6d
    https://t.me/proxy?server=135.126.94.98&port=8443&secret=eea0ab0c4fecabe69d1f332d42db7ebcdf63656461722e6272656e6b746563682e636f6d
 
-109. [459 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=193.23.212.187&port=443&secret=eeca42440ff53ac80d54a90cdad584e47f64726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=193.23.212.187&port=443&secret=eeca42440ff53ac80d54a90cdad584e47f64726976652e676f6f676c652e636f6d
+6. [362 ms | 0.3 КБ/с | FakeTLS | fable.brenktech.com]
+   tg://proxy?server=135.126.94.136&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6661626c652e6272656e6b746563682e636f6d
+   https://t.me/proxy?server=135.126.94.136&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6661626c652e6272656e6b746563682e636f6d
 
-110. [460 ms | 0.3 КБ/с | FakeTLS | str.proxynet.one]
-   tg://proxy?server=135.126.94.177&port=443&secret=eefdc40f85f9aed61e702269ce3b5892b67374722e70726f78796e65742e6f6e65
-   https://t.me/proxy?server=135.126.94.177&port=443&secret=eefdc40f85f9aed61e702269ce3b5892b67374722e70726f78796e65742e6f6e65
+7. [362 ms | 0.3 КБ/с | FakeTLS | w2b.silkgalaxy.click]
+   tg://proxy?server=135.126.94.73&port=8443&secret=ee1f27bae6233ccf450d22d8689510512d7732622e73696c6b67616c6178792e636c69636b
+   https://t.me/proxy?server=135.126.94.73&port=8443&secret=ee1f27bae6233ccf450d22d8689510512d7732622e73696c6b67616c6178792e636c69636b
 
-111. [461 ms | 0.3 КБ/с | FakeTLS | mami99.birchquay.xyz]
-   tg://proxy?server=135.126.94.121&port=443&secret=ee920a4026fcc79354d87c30db9280e5786d616d6939392e6269726368717561792e78797a
-   https://t.me/proxy?server=135.126.94.121&port=443&secret=ee920a4026fcc79354d87c30db9280e5786d616d6939392e6269726368717561792e78797a
+8. [363 ms | 0.3 КБ/с | FakeTLS | tide.valencaroast.com]
+   tg://proxy?server=135.126.94.191&port=8443&secret=ee16c9da495be8fdc1a3b862cca8acd887746964652e76616c656e6361726f6173742e636f6d
+   https://t.me/proxy?server=135.126.94.191&port=8443&secret=ee16c9da495be8fdc1a3b862cca8acd887746964652e76616c656e6361726f6173742e636f6d
 
-112. [461 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.94.123&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.123&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
+9. [363 ms | 0.3 КБ/с | FakeTLS | silver.valencaroast.com]
+   tg://proxy?server=135.126.94.63&port=8443&secret=ee83ea5cdece6c69c66f88fe2e71bd0b2c73696c7665722e76616c656e6361726f6173742e636f6d
+   https://t.me/proxy?server=135.126.94.63&port=8443&secret=ee83ea5cdece6c69c66f88fe2e71bd0b2c73696c7665722e76616c656e6361726f6173742e636f6d
 
-113. [461 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
-   tg://proxy?server=135.126.94.254&port=8443&secret=ee1bcb773581c1dda3ea34dea0705ac20b62726f777365722e79616e6465782e7275
-   https://t.me/proxy?server=135.126.94.254&port=8443&secret=ee1bcb773581c1dda3ea34dea0705ac20b62726f777365722e79616e6465782e7275
+10. [364 ms | 0.3 КБ/с | FakeTLS | autumn.dornavolt.com]
+   tg://proxy?server=135.126.94.55&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a617574756d6e2e646f726e61766f6c742e636f6d
+   https://t.me/proxy?server=135.126.94.55&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a617574756d6e2e646f726e61766f6c742e636f6d
 
-114. [461 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.63&port=8443&secret=eeebf9726b89cc8ca940357d833f491a04706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.63&port=8443&secret=eeebf9726b89cc8ca940357d833f491a04706574726f766963682e7275
-
-115. [462 ms | 0.3 КБ/с | FakeTLS | leloto39.mosswren.vip]
-   tg://proxy?server=135.126.94.223&port=443&secret=ee920a4026fcc79354d87c30db9280e5786c656c6f746f33392e6d6f73737772656e2e766970
-   https://t.me/proxy?server=135.126.94.223&port=443&secret=ee920a4026fcc79354d87c30db9280e5786c656c6f746f33392e6d6f73737772656e2e766970
-
-116. [462 ms | 0.3 КБ/с | FakeTLS | mazo84.tidelark.cc]
-   tg://proxy?server=135.126.94.51&port=443&secret=ee214011ba04108a7b1836df3a5e918b3b6d617a6f38342e746964656c61726b2e6363
-   https://t.me/proxy?server=135.126.94.51&port=443&secret=ee214011ba04108a7b1836df3a5e918b3b6d617a6f38342e746964656c61726b2e6363
-
-117. [462 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
-   tg://proxy?server=135.126.94.63&port=8443&secret=eee6d68a383edc6ed857763e33de47557562726f777365722e79616e6465782e7275
-   https://t.me/proxy?server=135.126.94.63&port=8443&secret=eee6d68a383edc6ed857763e33de47557562726f777365722e79616e6465782e7275
-
-118. [463 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.136&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.136&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-
-119. [463 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
-   tg://proxy?server=135.126.94.191&port=443&secret=ee2a72fc96a918d760d68fa48783cb17fe62726f777365722e79616e6465782e7275
-   https://t.me/proxy?server=135.126.94.191&port=443&secret=ee2a72fc96a918d760d68fa48783cb17fe62726f777365722e79616e6465782e7275
-
-120. [463 ms | 0.3 КБ/с | FakeTLS | ozon.ru]
-   tg://proxy?server=135.126.94.254&port=8443&secret=ee1b23e2b8b77686e9178974a63cef7b786f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.254&port=8443&secret=ee1b23e2b8b77686e9178974a63cef7b786f7a6f6e2e7275
-
-121. [463 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.254&port=443&secret=ee5af56d14a5e30c77bcf240e6bb6975b6706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.254&port=443&secret=ee5af56d14a5e30c77bcf240e6bb6975b6706574726f766963682e7275
-
-122. [463 ms | 0.3 КБ/с | FakeTLS | nypo94.mosswren.vip]
-   tg://proxy?server=193.23.212.229&port=443&secret=ee24c8636b7e946779a023ee708370719b6e79706f39342e6d6f73737772656e2e766970
-   https://t.me/proxy?server=193.23.212.229&port=443&secret=ee24c8636b7e946779a023ee708370719b6e79706f39342e6d6f73737772656e2e766970
-
-123. [464 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.203&port=8443&secret=eeea1640a7b0b4eadad9281c30f4b42ca8786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.203&port=8443&secret=eeea1640a7b0b4eadad9281c30f4b42ca8786170692e6f7a6f6e2e7275
-
-124. [464 ms | 0.3 КБ/с | FakeTLS | w2b.silkgalaxy.click]
-   tg://proxy?server=135.126.94.243&port=8443&secret=ee1f27bae6233ccf450d22d8689510512d7732622e73696c6b67616c6178792e636c69636b
-   https://t.me/proxy?server=135.126.94.243&port=8443&secret=ee1f27bae6233ccf450d22d8689510512d7732622e73696c6b67616c6178792e636c69636b
-
-125. [464 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
-   tg://proxy?server=135.126.94.254&port=8443&secret=eef17c22a56cac8bd46d12b91f8f9e102f62726f777365722e79616e6465782e7275
-   https://t.me/proxy?server=135.126.94.254&port=8443&secret=eef17c22a56cac8bd46d12b91f8f9e102f62726f777365722e79616e6465782e7275
-
-126. [464 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.4&port=443&secret=ee4abe44348ba405ac59448f7f9fe6353c706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.4&port=443&secret=ee4abe44348ba405ac59448f7f9fe6353c706574726f766963682e7275
-
-127. [464 ms | 0.3 КБ/с | FakeTLS | mamasu88.tidelark.cc]
-   tg://proxy?server=135.126.94.51&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd206d616d61737538382e746964656c61726b2e6363
-   https://t.me/proxy?server=135.126.94.51&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd206d616d61737538382e746964656c61726b2e6363
-
-128. [464 ms | 0.3 КБ/с | FakeTLS | mt5.telehelp.one]
-   tg://proxy?server=193.23.213.67&port=443&secret=eecdd44ace463aa631c24cfdd953e7c5c36d74352e74656c6568656c702e6f6e65
-   https://t.me/proxy?server=193.23.213.67&port=443&secret=eecdd44ace463aa631c24cfdd953e7c5c36d74352e74656c6568656c702e6f6e65
-
-129. [465 ms | 0.3 КБ/с | FakeTLS | mito38.mosswren.vip]
-   tg://proxy?server=135.126.94.116&port=443&secret=eea02849a55daccdc7f7a05691b7ef7cd16d69746f33382e6d6f73737772656e2e766970
-   https://t.me/proxy?server=135.126.94.116&port=443&secret=eea02849a55daccdc7f7a05691b7ef7cd16d69746f33382e6d6f73737772656e2e766970
-
-130. [465 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.94.177&port=443&secret=eeaa589eb4d6d7e46b02a8d72d3a0db10764726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.177&port=443&secret=eeaa589eb4d6d7e46b02a8d72d3a0db10764726976652e676f6f676c652e636f6d
-
-131. [465 ms | 0.3 КБ/с | FakeTLS | kasu10.tidelark.cc]
-   tg://proxy?server=135.126.94.49&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56b61737531302e746964656c61726b2e6363
-   https://t.me/proxy?server=135.126.94.49&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56b61737531302e746964656c61726b2e6363
-
-132. [465 ms | 0.3 КБ/с | FakeTLS | mt11.telehelp.one]
-   tg://proxy?server=193.23.212.187&port=443&secret=ee56942a3c0d461a249cb84099d3d73c716d7431312e74656c6568656c702e6f6e65
-   https://t.me/proxy?server=193.23.212.187&port=443&secret=ee56942a3c0d461a249cb84099d3d73c716d7431312e74656c6568656c702e6f6e65
-
-133. [466 ms | 0.3 КБ/с | FakeTLS | visu82.tidalbirch.sbs]
-   tg://proxy?server=135.126.94.49&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e57669737538322e746964616c62697263682e736273
-   https://t.me/proxy?server=135.126.94.49&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e57669737538322e746964616c62697263682e736273
-
-134. [466 ms | 0.3 КБ/с | FakeTLS | ridgejade.velvetwindow.cc]
-   tg://proxy?server=135.126.94.55&port=8443&secret=ee0fd5544857ba417360eaa1abb679372f72696467656a6164652e76656c76657477696e646f772e6363
-   https://t.me/proxy?server=135.126.94.55&port=8443&secret=ee0fd5544857ba417360eaa1abb679372f72696467656a6164652e76656c76657477696e646f772e6363
-
-135. [466 ms | 0.3 КБ/с | FakeTLS | w2a.silkgalaxy.click]
-   tg://proxy?server=135.126.94.84&port=8443&secret=ee1f27bae6233ccf450d22d8689510512d7732612e73696c6b67616c6178792e636c69636b
-   https://t.me/proxy?server=135.126.94.84&port=8443&secret=ee1f27bae6233ccf450d22d8689510512d7732612e73696c6b67616c6178792e636c69636b
-
-136. [466 ms | 0.3 КБ/с | FakeTLS | apple.brenktech.com]
-   tg://proxy?server=135.126.94.98&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6170706c652e6272656e6b746563682e636f6d
-   https://t.me/proxy?server=135.126.94.98&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6170706c652e6272656e6b746563682e636f6d
-
-137. [467 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.101&port=8443&secret=ee69ddd419c3b2269c2959013a2265f734706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.101&port=8443&secret=ee69ddd419c3b2269c2959013a2265f734706574726f766963682e7275
-
-138. [467 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
-   tg://proxy?server=135.126.94.126&port=443&secret=ee4744890f29a9d82cf4673d7fed152ea062726f777365722e79616e6465782e7275
-   https://t.me/proxy?server=135.126.94.126&port=443&secret=ee4744890f29a9d82cf4673d7fed152ea062726f777365722e79616e6465782e7275
-
-139. [467 ms | 0.3 КБ/с | FakeTLS | nema57.quietfjord.click]
-   tg://proxy?server=135.126.94.49&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56e656d6135372e7175696574666a6f72642e636c69636b
-   https://t.me/proxy?server=135.126.94.49&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56e656d6135372e7175696574666a6f72642e636c69636b
-
-140. [467 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.60&port=443&secret=ee104dfe5da09d676c233f72e6d8daaef4706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.60&port=443&secret=ee104dfe5da09d676c233f72e6d8daaef4706574726f766963682e7275
-
-141. [467 ms | 0.3 КБ/с | FakeTLS | avito.ru]
-   tg://proxy?server=135.126.94.63&port=8443&secret=eee1d528d13649f8288c1ea7898787b486617669746f2e7275
-   https://t.me/proxy?server=135.126.94.63&port=8443&secret=eee1d528d13649f8288c1ea7898787b486617669746f2e7275
-
-142. [468 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
-   tg://proxy?server=135.126.94.126&port=443&secret=ee779e9f58a7841578350dfd6d464f462062726f777365722e79616e6465782e7275
-   https://t.me/proxy?server=135.126.94.126&port=443&secret=ee779e9f58a7841578350dfd6d464f462062726f777365722e79616e6465782e7275
-
-143. [468 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.94.70&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.70&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-
-144. [469 ms | 0.3 КБ/с | FakeTLS | mosssky.dornavolt.com]
-   tg://proxy?server=135.126.94.124&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a6d6f7373736b792e646f726e61766f6c742e636f6d
-   https://t.me/proxy?server=135.126.94.124&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a6d6f7373736b792e646f726e61766f6c742e636f6d
-
-145. [469 ms | 0.3 КБ/с | FakeTLS | raga77.tidalbirch.sbs]
-   tg://proxy?server=135.126.94.51&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d7261676137372e746964616c62697263682e736273
-   https://t.me/proxy?server=135.126.94.51&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d7261676137372e746964616c62697263682e736273
-
-146. [469 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.51&port=8443&secret=eeec569fca8169b57457c573b55bbaa8ec706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.51&port=8443&secret=eeec569fca8169b57457c573b55bbaa8ec706574726f766963682e7275
-
-147. [469 ms | 0.3 КБ/с | FakeTLS | w2a.silkgalaxy.click]
-   tg://proxy?server=135.126.94.84&port=8443&secret=ee40f777d1f3aefb14e1af4f7b464571467732612e73696c6b67616c6178792e636c69636b
-   https://t.me/proxy?server=135.126.94.84&port=8443&secret=ee40f777d1f3aefb14e1af4f7b464571467732612e73696c6b67616c6178792e636c69636b
-
-148. [469 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=193.23.212.119&port=443&secret=ee2d1bb45f31056d1063563fc6e38e5a1064726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=193.23.212.119&port=443&secret=ee2d1bb45f31056d1063563fc6e38e5a1064726976652e676f6f676c652e636f6d
-
-149. [469 ms | 0.3 КБ/с | FakeTLS | max.ru]
-   tg://proxy?server=193.23.212.14&port=4515&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e6d61782e7275
-   https://t.me/proxy?server=193.23.212.14&port=4515&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e6d61782e7275
-
-150. [469 ms | 0.3 КБ/с | FakeTLS | ultra.proxynet.tech]
-   tg://proxy?server=193.23.212.187&port=443&secret=eec5b6dfd5a5f78d29e7eee7aa64aae742756c7472612e70726f78796e65742e74656368
-   https://t.me/proxy?server=193.23.212.187&port=443&secret=eec5b6dfd5a5f78d29e7eee7aa64aae742756c7472612e70726f78796e65742e74656368
-
-151. [469 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=193.23.212.77&port=443&secret=ee616cf892574b078aab3f73e63b8b7df4786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=193.23.212.77&port=443&secret=ee616cf892574b078aab3f73e63b8b7df4786170692e6f7a6f6e2e7275
-
-152. [470 ms | 0.3 КБ/с | FakeTLS | tokane46.tidelark.cc]
-   tg://proxy?server=135.126.94.121&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd20746f6b616e6534362e746964656c61726b2e6363
-   https://t.me/proxy?server=135.126.94.121&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd20746f6b616e6534362e746964656c61726b2e6363
-
-153. [470 ms | 0.3 КБ/с | FakeTLS | nyne45.foxglade.xyz]
-   tg://proxy?server=135.126.94.4&port=443&secret=ee899032aa75159cc1d735f15e7a0e3a6e6e796e6534352e666f78676c6164652e78797a
-   https://t.me/proxy?server=135.126.94.4&port=443&secret=ee899032aa75159cc1d735f15e7a0e3a6e6e796e6534352e666f78676c6164652e78797a
-
-154. [470 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.60&port=8443&secret=ee6dfbca19c79d8962f0357e47140cdbdc706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.60&port=8443&secret=ee6dfbca19c79d8962f0357e47140cdbdc706574726f766963682e7275
-
-155. [470 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=193.23.213.22&port=443&secret=ee64d82259209aa26cf44e9883ccbc15d964726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=193.23.213.22&port=443&secret=ee64d82259209aa26cf44e9883ccbc15d964726976652e676f6f676c652e636f6d
-
-156. [471 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.126&port=8443&secret=ee2ad112aa3c927eb2ebec44fd1733cc49786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.126&port=8443&secret=ee2ad112aa3c927eb2ebec44fd1733cc49786170692e6f7a6f6e2e7275
-
-157. [471 ms | 0.3 КБ/с | FakeTLS | toleka79.mosswren.vip]
-   tg://proxy?server=135.126.94.223&port=443&secret=ee6ce7aa9636179a5f67366aaab4702a26746f6c656b6137392e6d6f73737772656e2e766970
-   https://t.me/proxy?server=135.126.94.223&port=443&secret=ee6ce7aa9636179a5f67366aaab4702a26746f6c656b6137392e6d6f73737772656e2e766970
-
-158. [471 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.60&port=8443&secret=eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.60&port=8443&secret=eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275
-
-159. [471 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.62&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.62&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-
-160. [471 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.85&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.85&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9706574726f766963682e7275
-
-161. [472 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.123&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.123&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-
-162. [472 ms | 0.3 КБ/с | FakeTLS | autumn.dornavolt.com]
-   tg://proxy?server=135.126.94.124&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a617574756d6e2e646f726e61766f6c742e636f6d
-   https://t.me/proxy?server=135.126.94.124&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a617574756d6e2e646f726e61766f6c742e636f6d
-
-163. [472 ms | 0.3 КБ/с | FakeTLS | suto32.foxglade.xyz]
-   tg://proxy?server=135.126.94.4&port=443&secret=eeb0a621aecd97816306c197d21a8bf47b7375746f33322e666f78676c6164652e78797a
-   https://t.me/proxy?server=135.126.94.4&port=443&secret=eeb0a621aecd97816306c197d21a8bf47b7375746f33322e666f78676c6164652e78797a
-
-164. [472 ms | 0.3 КБ/с | FakeTLS | sulo31.tidelark.cc]
-   tg://proxy?server=135.126.94.49&port=443&secret=ee920a4026fcc79354d87c30db9280e57873756c6f33312e746964656c61726b2e6363
-   https://t.me/proxy?server=135.126.94.49&port=443&secret=ee920a4026fcc79354d87c30db9280e57873756c6f33312e746964656c61726b2e6363
-
-165. [472 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.60&port=8443&secret=ee251f38427f89013b28f9114a754ee704786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.60&port=8443&secret=ee251f38427f89013b28f9114a754ee704786170692e6f7a6f6e2e7275
-
-166. [472 ms | 0.3 КБ/с | FakeTLS | ozon.ru]
-   tg://proxy?server=135.126.94.63&port=8443&secret=ee2a72fc96a918d760d68fa48783cb17fe6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.63&port=8443&secret=ee2a72fc96a918d760d68fa48783cb17fe6f7a6f6e2e7275
-
-167. [472 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.70&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.70&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
-
-168. [472 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=193.23.213.145&port=443&secret=eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=193.23.213.145&port=443&secret=eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d
-
-169. [473 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.203&port=8443&secret=ee7b7ab3da1b1cf3dad8b26b452df3ba82786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.203&port=8443&secret=ee7b7ab3da1b1cf3dad8b26b452df3ba82786170692e6f7a6f6e2e7275
-
-170. [473 ms | 0.3 КБ/с | FakeTLS | olivesail.velvetwindow.cc]
-   tg://proxy?server=135.126.94.75&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f6c6976657361696c2e76656c76657477696e646f772e6363
-   https://t.me/proxy?server=135.126.94.75&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f6c6976657361696c2e76656c76657477696e646f772e6363
-
-171. [473 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.94.98&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.98&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
-
-172. [474 ms | 0.3 КБ/с | FakeTLS | foxpolar.ashwren.xyz]
+11. [365 ms | 0.3 КБ/с | FakeTLS | foxpolar.ashwren.xyz]
    tg://proxy?server=135.126.94.175&port=8443&secret=ee1b23e2b8b77686e9178974a63cef7b78666f78706f6c61722e6173687772656e2e78797a
    https://t.me/proxy?server=135.126.94.175&port=8443&secret=ee1b23e2b8b77686e9178974a63cef7b78666f78706f6c61722e6173687772656e2e78797a
 
-173. [474 ms | 0.3 КБ/с | FakeTLS | avito.ru]
-   tg://proxy?server=135.126.94.254&port=443&secret=eee788e53ce009b9fbd93be151fb3c9667617669746f2e7275
-   https://t.me/proxy?server=135.126.94.254&port=443&secret=eee788e53ce009b9fbd93be151fb3c9667617669746f2e7275
+12. [365 ms | 0.3 КБ/с | FakeTLS | breeze.paperteapot.com]
+   tg://proxy?server=135.126.94.75&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94627265657a652e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.75&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94627265657a652e7061706572746561706f742e636f6d
 
-174. [475 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
-   tg://proxy?server=135.126.94.126&port=8443&secret=ee827bb7e0257a090d747ba7dde413ab0562726f777365722e79616e6465782e7275
-   https://t.me/proxy?server=135.126.94.126&port=8443&secret=ee827bb7e0257a090d747ba7dde413ab0562726f777365722e79616e6465782e7275
+13. [367 ms | 0.3 КБ/с | FakeTLS | amber.dornavolt.com]
+   tg://proxy?server=135.126.94.55&port=8443&secret=ee3594e6131ded81a08d2db4656f796555616d6265722e646f726e61766f6c742e636f6d
+   https://t.me/proxy?server=135.126.94.55&port=8443&secret=ee3594e6131ded81a08d2db4656f796555616d6265722e646f726e61766f6c742e636f6d
 
-175. [475 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.175&port=8443&secret=ee19985ef4c0f2c3677c8296c771726d00786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.175&port=8443&secret=ee19985ef4c0f2c3677c8296c771726d00786170692e6f7a6f6e2e7275
+14. [368 ms | 0.3 КБ/с | FakeTLS | oceanaurora.heronglade.space]
+   tg://proxy?server=135.126.94.203&port=443&secret=ee0877c2baccb77b19fb8dac58c285320f6f6365616e6175726f72612e6865726f6e676c6164652e7370616365
+   https://t.me/proxy?server=135.126.94.203&port=443&secret=ee0877c2baccb77b19fb8dac58c285320f6f6365616e6175726f72612e6865726f6e676c6164652e7370616365
 
-176. [475 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.251&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.251&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+15. [368 ms | 0.3 КБ/с | FakeTLS | amber.dornavolt.com]
+   tg://proxy?server=135.126.94.55&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a616d6265722e646f726e61766f6c742e636f6d
+   https://t.me/proxy?server=135.126.94.55&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a616d6265722e646f726e61766f6c742e636f6d
 
-177. [475 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.49&port=8443&secret=ee1c0302da542b3dbfa43927dfa654feaf786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.49&port=8443&secret=ee1c0302da542b3dbfa43927dfa654feaf786170692e6f7a6f6e2e7275
+16. [368 ms | 0.3 КБ/с | FakeTLS | onyx.silkgalaxy.click]
+   tg://proxy?server=193.23.212.250&port=8443&secret=ee33533a05e7be2f20824c163f61985faa6f6e79782e73696c6b67616c6178792e636c69636b
+   https://t.me/proxy?server=193.23.212.250&port=8443&secret=ee33533a05e7be2f20824c163f61985faa6f6e79782e73696c6b67616c6178792e636c69636b
 
-178. [476 ms | 0.3 КБ/с | FakeTLS | cherry.paperteapot.com]
-   tg://proxy?server=135.126.94.228&port=443&secret=eee13a3b48b7128c8f851c975cf595afd56368657272792e7061706572746561706f742e636f6d
-   https://t.me/proxy?server=135.126.94.228&port=443&secret=eee13a3b48b7128c8f851c975cf595afd56368657272792e7061706572746561706f742e636f6d
+17. [369 ms | 0.3 КБ/с | FakeTLS | birch.paperteapot.com]
+   tg://proxy?server=135.126.94.228&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9462697263682e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.228&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9462697263682e7061706572746561706f742e636f6d
 
-179. [476 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.49&port=443&secret=eee2bb975ea85e1dc2466cf7f309ce6b95706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.49&port=443&secret=eee2bb975ea85e1dc2466cf7f309ce6b95706574726f766963682e7275
+18. [369 ms | 0.3 КБ/с | FakeTLS | w2b.silkgalaxy.click]
+   tg://proxy?server=135.126.94.73&port=8443&secret=ee40f777d1f3aefb14e1af4f7b464571467732622e73696c6b67616c6178792e636c69636b
+   https://t.me/proxy?server=135.126.94.73&port=8443&secret=ee40f777d1f3aefb14e1af4f7b464571467732622e73696c6b67616c6178792e636c69636b
 
-180. [476 ms | 0.3 КБ/с | FakeTLS | suvisu27.tidelark.cc]
-   tg://proxy?server=135.126.94.51&port=443&secret=ee899032aa75159cc1d735f15e7a0e3a6e73757669737532372e746964656c61726b2e6363
-   https://t.me/proxy?server=135.126.94.51&port=443&secret=ee899032aa75159cc1d735f15e7a0e3a6e73757669737532372e746964656c61726b2e6363
+19. [369 ms | 0.3 КБ/с | FakeTLS | prairie.brenktech.com]
+   tg://proxy?server=135.126.94.98&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9707261697269652e6272656e6b746563682e636f6d
+   https://t.me/proxy?server=135.126.94.98&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9707261697269652e6272656e6b746563682e636f6d
 
-181. [476 ms | 0.3 КБ/с | FakeTLS | biscotti.yektanet.com]
-   tg://proxy?server=193.23.212.14&port=4515&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d
-   https://t.me/proxy?server=193.23.212.14&port=4515&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d
+20. [370 ms | 0.3 КБ/с | FakeTLS | ivory.valencaroast.com]
+   tg://proxy?server=135.126.94.63&port=8443&secret=ee388a089dcaef06f7985e090437486c4f69766f72792e76616c656e6361726f6173742e636f6d
+   https://t.me/proxy?server=135.126.94.63&port=8443&secret=ee388a089dcaef06f7985e090437486c4f69766f72792e76616c656e6361726f6173742e636f6d
 
-182. [476 ms | 0.3 КБ/с | FakeTLS | milo44.mosswren.vip]
-   tg://proxy?server=193.23.213.134&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6d696c6f34342e6d6f73737772656e2e766970
-   https://t.me/proxy?server=193.23.213.134&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6d696c6f34342e6d6f73737772656e2e766970
+21. [371 ms | 0.3 КБ/с | FakeTLS | winter.heronglade.space]
+   tg://proxy?server=135.126.94.203&port=443&secret=ee0fd5544857ba417360eaa1abb679372f77696e7465722e6865726f6e676c6164652e7370616365
+   https://t.me/proxy?server=135.126.94.203&port=443&secret=ee0fd5544857ba417360eaa1abb679372f77696e7465722e6865726f6e676c6164652e7370616365
 
-183. [477 ms | 0.3 КБ/с | FakeTLS | avito.ru]
-   tg://proxy?server=135.126.94.126&port=8443&secret=ee71184e2ac505ed5840dd5a00da3318f3617669746f2e7275
-   https://t.me/proxy?server=135.126.94.126&port=8443&secret=ee71184e2ac505ed5840dd5a00da3318f3617669746f2e7275
+22. [372 ms | 0.3 КБ/с | FakeTLS | azure.valencaroast.com]
+   tg://proxy?server=135.126.94.191&port=8443&secret=ee375ea1c51c7006b9c3276f31e9f792b2617a7572652e76616c656e6361726f6173742e636f6d
+   https://t.me/proxy?server=135.126.94.191&port=8443&secret=ee375ea1c51c7006b9c3276f31e9f792b2617a7572652e76616c656e6361726f6173742e636f6d
 
-184. [478 ms | 0.3 КБ/с | FakeTLS | reed.valencaroast.com]
+23. [372 ms | 0.3 КБ/с | FakeTLS | cherry.brenktech.com]
+   tg://proxy?server=135.126.94.98&port=8443&secret=eea0ab0c4fecabe69d1f332d42db7ebcdf6368657272792e6272656e6b746563682e636f6d
+   https://t.me/proxy?server=135.126.94.98&port=8443&secret=eea0ab0c4fecabe69d1f332d42db7ebcdf6368657272792e6272656e6b746563682e636f6d
+
+24. [373 ms | 0.3 КБ/с | FakeTLS | avito.ru]
+   tg://proxy?server=135.126.94.126&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275
+   https://t.me/proxy?server=135.126.94.126&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275
+
+25. [373 ms | 0.3 КБ/с | FakeTLS | apple.brenktech.com]
+   tg://proxy?server=135.126.94.136&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6170706c652e6272656e6b746563682e636f6d
+   https://t.me/proxy?server=135.126.94.136&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6170706c652e6272656e6b746563682e636f6d
+
+26. [373 ms | 0.3 КБ/с | FakeTLS | ozon.ru]
+   tg://proxy?server=135.126.94.254&port=443&secret=ee19985ef4c0f2c3677c8296c771726d006f7a6f6e2e7275
+   https://t.me/proxy?server=135.126.94.254&port=443&secret=ee19985ef4c0f2c3677c8296c771726d006f7a6f6e2e7275
+
+27. [373 ms | 0.3 КБ/с | FakeTLS | azure.velvetwindow.cc]
+   tg://proxy?server=135.126.94.90&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94617a7572652e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.90&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94617a7572652e76656c76657477696e646f772e6363
+
+28. [373 ms | 0.3 КБ/с | FakeTLS | beacon.silkgalaxy.click]
+   tg://proxy?server=193.23.212.250&port=8443&secret=eee13a3b48b7128c8f851c975cf595afd5626561636f6e2e73696c6b67616c6178792e636c69636b
+   https://t.me/proxy?server=193.23.212.250&port=8443&secret=eee13a3b48b7128c8f851c975cf595afd5626561636f6e2e73696c6b67616c6178792e636c69636b
+
+29. [374 ms | 0.3 КБ/с | FakeTLS | w2a.silkgalaxy.click]
+   tg://proxy?server=135.126.94.84&port=8443&secret=ee40f777d1f3aefb14e1af4f7b464571467732612e73696c6b67616c6178792e636c69636b
+   https://t.me/proxy?server=135.126.94.84&port=8443&secret=ee40f777d1f3aefb14e1af4f7b464571467732612e73696c6b67616c6178792e636c69636b
+
+30. [375 ms | 0.3 КБ/с | FakeTLS | horizonbirch.brenktech.com]
+   tg://proxy?server=135.126.94.98&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9686f72697a6f6e62697263682e6272656e6b746563682e636f6d
+   https://t.me/proxy?server=135.126.94.98&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9686f72697a6f6e62697263682e6272656e6b746563682e636f6d
+
+31. [377 ms | 0.3 КБ/с | FakeTLS | ozon.ru]
+   tg://proxy?server=135.126.94.63&port=8443&secret=ee9c38052c4750fa1cf98a9391caf3eb246f7a6f6e2e7275
+   https://t.me/proxy?server=135.126.94.63&port=8443&secret=ee9c38052c4750fa1cf98a9391caf3eb246f7a6f6e2e7275
+
+32. [377 ms | 0.3 КБ/с | FakeTLS | w2a.silkgalaxy.click]
+   tg://proxy?server=135.126.94.84&port=8443&secret=ee1f27bae6233ccf450d22d8689510512d7732612e73696c6b67616c6178792e636c69636b
+   https://t.me/proxy?server=135.126.94.84&port=8443&secret=ee1f27bae6233ccf450d22d8689510512d7732612e73696c6b67616c6178792e636c69636b
+
+33. [378 ms | 0.3 КБ/с | FakeTLS | apple.brenktech.com]
+   tg://proxy?server=135.126.94.136&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e96170706c652e6272656e6b746563682e636f6d
+   https://t.me/proxy?server=135.126.94.136&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e96170706c652e6272656e6b746563682e636f6d
+
+34. [378 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
+   tg://proxy?server=193.23.213.19&port=443&secret=ee214011ba04108a7b1836df3a5e918b3b786170692e6f7a6f6e2e7275
+   https://t.me/proxy?server=193.23.213.19&port=443&secret=ee214011ba04108a7b1836df3a5e918b3b786170692e6f7a6f6e2e7275
+
+35. [379 ms | 0.3 КБ/с | FakeTLS | mt13.telehelp.one]
+   tg://proxy?server=193.23.213.127&port=443&secret=ee9799beab7d91add246dcaeb27dd698f26d7431332e74656c6568656c702e6f6e65
+   https://t.me/proxy?server=193.23.213.127&port=443&secret=ee9799beab7d91add246dcaeb27dd698f26d7431332e74656c6568656c702e6f6e65
+
+36. [380 ms | 0.3 КБ/с | FakeTLS | orchid.velvetwindow.cc]
+   tg://proxy?server=135.126.94.55&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f72636869642e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.55&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f72636869642e76656c76657477696e646f772e6363
+
+37. [381 ms | 0.3 КБ/с | FakeTLS | reed.valencaroast.com]
+   tg://proxy?server=135.126.94.191&port=8443&secret=ee16c9da495be8fdc1a3b862cca8acd887726565642e76616c656e6361726f6173742e636f6d
+   https://t.me/proxy?server=135.126.94.191&port=8443&secret=ee16c9da495be8fdc1a3b862cca8acd887726565642e76616c656e6361726f6173742e636f6d
+
+38. [381 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
+   tg://proxy?server=135.126.94.191&port=443&secret=ee2a72fc96a918d760d68fa48783cb17fe62726f777365722e79616e6465782e7275
+   https://t.me/proxy?server=135.126.94.191&port=443&secret=ee2a72fc96a918d760d68fa48783cb17fe62726f777365722e79616e6465782e7275
+
+39. [382 ms | 0.3 КБ/с | FakeTLS | reed.valencaroast.com]
    tg://proxy?server=135.126.94.126&port=8443&secret=ee16c9da495be8fdc1a3b862cca8acd887726565642e76616c656e6361726f6173742e636f6d
    https://t.me/proxy?server=135.126.94.126&port=8443&secret=ee16c9da495be8fdc1a3b862cca8acd887726565642e76616c656e6361726f6173742e636f6d
 
-185. [478 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
-   tg://proxy?server=135.126.94.126&port=8443&secret=ee375ea1c51c7006b9c3276f31e9f792b2706574726f766963682e7275
-   https://t.me/proxy?server=135.126.94.126&port=8443&secret=ee375ea1c51c7006b9c3276f31e9f792b2706574726f766963682e7275
+40. [383 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.123&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.123&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
 
-186. [478 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.51&port=8443&secret=eed55fb51ca705b72784df27f1fbe16191786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.51&port=8443&secret=eed55fb51ca705b72784df27f1fbe16191786170692e6f7a6f6e2e7275
+41. [383 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.126&port=8443&secret=ee16c9da495be8fdc1a3b862cca8acd887706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.126&port=8443&secret=ee16c9da495be8fdc1a3b862cca8acd887706574726f766963682e7275
 
-187. [479 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
-   tg://proxy?server=135.126.94.254&port=8443&secret=eef17c22a56cac8bd46d12b91f8f9e102f62726f777365722e79616e6465782e7275
-   https://t.me/proxy?server=135.126.94.254&port=8443&secret=eef17c22a56cac8bd46d12b91f8f9e102f62726f777365722e79616e6465782e7275
+42. [383 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
+   tg://proxy?server=135.126.94.191&port=443&secret=ee2a72fc96a918d760d68fa48783cb17fe62726f777365722e79616e6465782e7275
+   https://t.me/proxy?server=135.126.94.191&port=443&secret=ee2a72fc96a918d760d68fa48783cb17fe62726f777365722e79616e6465782e7275
 
-188. [479 ms | 0.3 КБ/с | FakeTLS | ozon.ru]
-   tg://proxy?server=135.126.94.63&port=443&secret=ee71184e2ac505ed5840dd5a00da3318f36f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.63&port=443&secret=ee71184e2ac505ed5840dd5a00da3318f36f7a6f6e2e7275
+43. [383 ms | 0.3 КБ/с | FakeTLS | avito.ru]
+   tg://proxy?server=135.126.94.191&port=443&secret=ee2d41dffff1a709fab3857583bca0c360617669746f2e7275
+   https://t.me/proxy?server=135.126.94.191&port=443&secret=ee2d41dffff1a709fab3857583bca0c360617669746f2e7275
 
-189. [480 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
-   tg://proxy?server=135.126.94.191&port=443&secret=eee1d528d13649f8288c1ea7898787b486786170692e6f7a6f6e2e7275
-   https://t.me/proxy?server=135.126.94.191&port=443&secret=eee1d528d13649f8288c1ea7898787b486786170692e6f7a6f6e2e7275
+44. [383 ms | 0.3 КБ/с | FakeTLS | dune.velvetwindow.cc]
+   tg://proxy?server=135.126.94.228&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9464756e652e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.228&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9464756e652e76656c76657477696e646f772e6363
 
-190. [480 ms | 0.3 КБ/с | FakeTLS | kasu85.tidelark.cc]
-   tg://proxy?server=135.126.94.4&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56b61737538352e746964656c61726b2e6363
-   https://t.me/proxy?server=135.126.94.4&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56b61737538352e746964656c61726b2e6363
+45. [383 ms | 0.3 КБ/с | FakeTLS | ruby.paperteapot.com]
+   tg://proxy?server=135.126.94.90&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94727562792e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.90&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94727562792e7061706572746561706f742e636f6d
 
-191. [480 ms | 0.3 КБ/с | FakeTLS | lotoka28.copperwren.click]
-   tg://proxy?server=135.126.94.51&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6c6f746f6b6132382e636f707065727772656e2e636c69636b
-   https://t.me/proxy?server=135.126.94.51&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6c6f746f6b6132382e636f707065727772656e2e636c69636b
+46. [383 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=193.23.213.184&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
+   https://t.me/proxy?server=193.23.213.184&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
 
-192. [480 ms | 0.3 КБ/с | FakeTLS | avito.ru]
-   tg://proxy?server=135.126.94.63&port=8443&secret=ee639c86e8980a547e7797252e8649fb55617669746f2e7275
-   https://t.me/proxy?server=135.126.94.63&port=8443&secret=ee639c86e8980a547e7797252e8649fb55617669746f2e7275
+47. [384 ms | 0.3 КБ/с | FakeTLS | reedviolet.heronglade.space]
+   tg://proxy?server=135.126.94.11&port=443&secret=ee5f530c249f9033b788dfb76b2cdb19f67265656476696f6c65742e6865726f6e676c6164652e7370616365
+   https://t.me/proxy?server=135.126.94.11&port=443&secret=ee5f530c249f9033b788dfb76b2cdb19f67265656476696f6c65742e6865726f6e676c6164652e7370616365
 
-193. [480 ms | 0.3 КБ/с | FakeTLS | core.proxynet.one]
-   tg://proxy?server=193.23.212.187&port=443&secret=ee4979a9ce2ee71a636dcf3b305825745a636f72652e70726f78796e65742e6f6e65
-   https://t.me/proxy?server=193.23.212.187&port=443&secret=ee4979a9ce2ee71a636dcf3b305825745a636f72652e70726f78796e65742e6f6e65
+48. [384 ms | 0.3 КБ/с | FakeTLS | str.proxynet.one]
+   tg://proxy?server=135.126.94.177&port=443&secret=eefdc40f85f9aed61e702269ce3b5892b67374722e70726f78796e65742e6f6e65
+   https://t.me/proxy?server=135.126.94.177&port=443&secret=eefdc40f85f9aed61e702269ce3b5892b67374722e70726f78796e65742e6f6e65
 
-194. [481 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=135.126.94.121&port=8443&secret=eea02849a55daccdc7f7a05691b7ef7cd164726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=135.126.94.121&port=8443&secret=eea02849a55daccdc7f7a05691b7ef7cd164726976652e676f6f676c652e636f6d
+49. [384 ms | 0.3 КБ/с | FakeTLS | cobalt.sorrelbay.xyz]
+   tg://proxy?server=135.126.94.191&port=8443&secret=ee2a72fc96a918d760d68fa48783cb17fe636f62616c742e736f7272656c6261792e78797a
+   https://t.me/proxy?server=135.126.94.191&port=8443&secret=ee2a72fc96a918d760d68fa48783cb17fe636f62616c742e736f7272656c6261792e78797a
 
-195. [481 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
+50. [384 ms | 0.3 КБ/с | FakeTLS | cherry.paperteapot.com]
+   tg://proxy?server=135.126.94.228&port=443&secret=eee13a3b48b7128c8f851c975cf595afd56368657272792e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.228&port=443&secret=eee13a3b48b7128c8f851c975cf595afd56368657272792e7061706572746561706f742e636f6d
+
+51. [384 ms | 0.3 КБ/с | FakeTLS | w2b.silkgalaxy.click]
+   tg://proxy?server=135.126.94.243&port=8443&secret=ee1f27bae6233ccf450d22d8689510512d7732622e73696c6b67616c6178792e636c69636b
+   https://t.me/proxy?server=135.126.94.243&port=8443&secret=ee1f27bae6233ccf450d22d8689510512d7732622e73696c6b67616c6178792e636c69636b
+
+52. [384 ms | 0.3 КБ/с | FakeTLS | bloomlake.dornavolt.com]
+   tg://proxy?server=135.126.94.55&port=8443&secret=ee3594e6131ded81a08d2db4656f796555626c6f6f6d6c616b652e646f726e61766f6c742e636f6d
+   https://t.me/proxy?server=135.126.94.55&port=8443&secret=ee3594e6131ded81a08d2db4656f796555626c6f6f6d6c616b652e646f726e61766f6c742e636f6d
+
+53. [384 ms | 0.3 КБ/с | FakeTLS | ripo43.mosswren.vip]
+   tg://proxy?server=193.23.212.229&port=443&secret=eecd7b5204a28b47f7cc34c673574336087269706f34332e6d6f73737772656e2e766970
+   https://t.me/proxy?server=193.23.212.229&port=443&secret=eecd7b5204a28b47f7cc34c673574336087269706f34332e6d6f73737772656e2e766970
+
+54. [385 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.251&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.251&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+
+55. [385 ms | 0.3 КБ/с | FakeTLS | mint.velvetwindow.cc]
+   tg://proxy?server=135.126.94.28&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946d696e742e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.28&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946d696e742e76656c76657477696e646f772e6363
+
+56. [385 ms | 0.3 КБ/с | FakeTLS | autumn.dornavolt.com]
+   tg://proxy?server=135.126.94.55&port=8443&secret=ee3594e6131ded81a08d2db4656f796555617574756d6e2e646f726e61766f6c742e636f6d
+   https://t.me/proxy?server=135.126.94.55&port=8443&secret=ee3594e6131ded81a08d2db4656f796555617574756d6e2e646f726e61766f6c742e636f6d
+
+57. [386 ms | 0.3 КБ/с | FakeTLS | mami99.birchquay.xyz]
+   tg://proxy?server=135.126.94.121&port=443&secret=ee920a4026fcc79354d87c30db9280e5786d616d6939392e6269726368717561792e78797a
+   https://t.me/proxy?server=135.126.94.121&port=443&secret=ee920a4026fcc79354d87c30db9280e5786d616d6939392e6269726368717561792e78797a
+
+58. [386 ms | 0.3 КБ/с | FakeTLS | mosssky.dornavolt.com]
+   tg://proxy?server=135.126.94.124&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a6d6f7373736b792e646f726e61766f6c742e636f6d
+   https://t.me/proxy?server=135.126.94.124&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a6d6f7373736b792e646f726e61766f6c742e636f6d
+
+59. [386 ms | 0.3 КБ/с | FakeTLS | www.prxtg.top]
+   tg://proxy?server=135.126.94.137&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
+   https://t.me/proxy?server=135.126.94.137&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
+
+60. [386 ms | 0.3 КБ/с | FakeTLS | ozon.ru]
+   tg://proxy?server=135.126.94.175&port=8443&secret=eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275
+   https://t.me/proxy?server=135.126.94.175&port=8443&secret=eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275
+
+61. [386 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
+   tg://proxy?server=135.126.94.254&port=8443&secret=eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275
+   https://t.me/proxy?server=135.126.94.254&port=8443&secret=eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275
+
+62. [386 ms | 0.3 КБ/с | FakeTLS | opal.velvetwindow.cc]
+   tg://proxy?server=135.126.94.55&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f70616c2e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.55&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f70616c2e76656c76657477696e646f772e6363
+
+63. [386 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.70&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.70&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+
+64. [386 ms | 0.3 КБ/с | FakeTLS | olivesail.velvetwindow.cc]
+   tg://proxy?server=135.126.94.90&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f6c6976657361696c2e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.90&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f6c6976657361696c2e76656c76657477696e646f772e6363
+
+65. [387 ms | 0.3 КБ/с | FakeTLS | forest.velvetwindow.cc]
+   tg://proxy?server=135.126.94.124&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94666f726573742e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.124&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94666f726573742e76656c76657477696e646f772e6363
+
+66. [387 ms | 0.3 КБ/с | FakeTLS | avito.ru]
+   tg://proxy?server=135.126.94.175&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275
+   https://t.me/proxy?server=135.126.94.175&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275
+
+67. [387 ms | 0.3 КБ/с | FakeTLS | opalautumn.ashwren.xyz]
+   tg://proxy?server=135.126.94.175&port=8443&secret=ee35b77f4185bde986b7b7eb06888207b66f70616c617574756d6e2e6173687772656e2e78797a
+   https://t.me/proxy?server=135.126.94.175&port=8443&secret=ee35b77f4185bde986b7b7eb06888207b66f70616c617574756d6e2e6173687772656e2e78797a
+
+68. [387 ms | 0.3 КБ/с | FakeTLS | toleka79.mosswren.vip]
+   tg://proxy?server=135.126.94.223&port=443&secret=ee6ce7aa9636179a5f67366aaab4702a26746f6c656b6137392e6d6f73737772656e2e766970
+   https://t.me/proxy?server=135.126.94.223&port=443&secret=ee6ce7aa9636179a5f67366aaab4702a26746f6c656b6137392e6d6f73737772656e2e766970
+
+69. [387 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
+   tg://proxy?server=193.23.213.22&port=443&secret=ee64d82259209aa26cf44e9883ccbc15d964726976652e676f6f676c652e636f6d
+   https://t.me/proxy?server=193.23.213.22&port=443&secret=ee64d82259209aa26cf44e9883ccbc15d964726976652e676f6f676c652e636f6d
+
+70. [388 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
+   tg://proxy?server=135.126.94.123&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
+   https://t.me/proxy?server=135.126.94.123&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
+
+71. [388 ms | 0.3 КБ/с | FakeTLS | anchorpolar.brenktech.com]
+   tg://proxy?server=135.126.94.136&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c616e63686f72706f6c61722e6272656e6b746563682e636f6d
+   https://t.me/proxy?server=135.126.94.136&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c616e63686f72706f6c61722e6272656e6b746563682e636f6d
+
+72. [388 ms | 0.3 КБ/с | FakeTLS | mt5.telehelp.one]
+   tg://proxy?server=135.126.94.137&port=443&secret=eecdd44ace463aa631c24cfdd953e7c5c36d74352e74656c6568656c702e6f6e65
+   https://t.me/proxy?server=135.126.94.137&port=443&secret=eecdd44ace463aa631c24cfdd953e7c5c36d74352e74656c6568656c702e6f6e65
+
+73. [388 ms | 0.3 КБ/с | FakeTLS | pine.velvetwindow.cc]
+   tg://proxy?server=135.126.94.28&port=8443&secret=ee0877c2baccb77b19fb8dac58c285320f70696e652e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.28&port=8443&secret=ee0877c2baccb77b19fb8dac58c285320f70696e652e76656c76657477696e646f772e6363
+
+74. [388 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.49&port=443&secret=eee2bb975ea85e1dc2466cf7f309ce6b95706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.49&port=443&secret=eee2bb975ea85e1dc2466cf7f309ce6b95706574726f766963682e7275
+
+75. [388 ms | 0.3 КБ/с | FakeTLS | bamboo.paperteapot.com]
+   tg://proxy?server=135.126.94.55&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9462616d626f6f2e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.55&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9462616d626f6f2e7061706572746561706f742e636f6d
+
+76. [388 ms | 0.3 КБ/с | FakeTLS | valley.paperteapot.com]
+   tg://proxy?server=135.126.94.90&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9476616c6c65792e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.90&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9476616c6c65792e7061706572746561706f742e636f6d
+
+77. [388 ms | 0.3 КБ/с | FakeTLS | dus.proxynet.one]
+   tg://proxy?server=193.23.213.137&port=443&secret=ee2f88afee8cb65d27019af8ff8a1f592e6475732e70726f78796e65742e6f6e65
+   https://t.me/proxy?server=193.23.213.137&port=443&secret=ee2f88afee8cb65d27019af8ff8a1f592e6475732e70726f78796e65742e6f6e65
+
+78. [389 ms | 0.3 КБ/с | FakeTLS | nectar.velvetwindow.cc]
+   tg://proxy?server=135.126.94.124&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946e65637461722e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.124&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946e65637461722e76656c76657477696e646f772e6363
+
+79. [389 ms | 0.3 КБ/с | FakeTLS | cedar.brenktech.com]
+   tg://proxy?server=135.126.94.136&port=8443&secret=eea0ab0c4fecabe69d1f332d42db7ebcdf63656461722e6272656e6b746563682e636f6d
+   https://t.me/proxy?server=135.126.94.136&port=8443&secret=eea0ab0c4fecabe69d1f332d42db7ebcdf63656461722e6272656e6b746563682e636f6d
+
+80. [389 ms | 0.3 КБ/с | FakeTLS | robin.brenktech.com]
+   tg://proxy?server=135.126.94.136&port=8443&secret=eed5333365c13229e0cc6430700259fb16726f62696e2e6272656e6b746563682e636f6d
+   https://t.me/proxy?server=135.126.94.136&port=8443&secret=eed5333365c13229e0cc6430700259fb16726f62696e2e6272656e6b746563682e636f6d
+
+81. [389 ms | 0.3 КБ/с | FakeTLS | reed.velvetwindow.cc]
+   tg://proxy?server=135.126.94.28&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94726565642e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.28&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94726565642e76656c76657477696e646f772e6363
+
+82. [389 ms | 0.3 КБ/с | FakeTLS | nyne45.foxglade.xyz]
+   tg://proxy?server=135.126.94.4&port=443&secret=ee899032aa75159cc1d735f15e7a0e3a6e6e796e6534352e666f78676c6164652e78797a
+   https://t.me/proxy?server=135.126.94.4&port=443&secret=ee899032aa75159cc1d735f15e7a0e3a6e6e796e6534352e666f78676c6164652e78797a
+
+83. [389 ms | 0.3 КБ/с | FakeTLS | orchidpixel.paperteapot.com]
+   tg://proxy?server=135.126.94.55&port=8443&secret=eed22d2bd417f77da839bd92a4a00f0cab6f7263686964706978656c2e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.55&port=8443&secret=eed22d2bd417f77da839bd92a4a00f0cab6f7263686964706978656c2e7061706572746561706f742e636f6d
+
+84. [389 ms | 0.3 КБ/с | FakeTLS | pebble.paperteapot.com]
+   tg://proxy?server=135.126.94.75&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94706562626c652e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.75&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94706562626c652e7061706572746561706f742e636f6d
+
+85. [389 ms | 0.3 КБ/с | FakeTLS | ocean.brenktech.com]
+   tg://proxy?server=135.126.94.98&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6f6365616e2e6272656e6b746563682e636f6d
+   https://t.me/proxy?server=135.126.94.98&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6f6365616e2e6272656e6b746563682e636f6d
+
+86. [390 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.251&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.251&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+
+87. [390 ms | 0.3 КБ/с | FakeTLS | avito.ru]
+   tg://proxy?server=193.23.212.107&port=443&secret=ee4de8688eb87423566f7282cf0fa95452617669746f2e7275
+   https://t.me/proxy?server=193.23.212.107&port=443&secret=ee4de8688eb87423566f7282cf0fa95452617669746f2e7275
+
+88. [391 ms | 0.3 КБ/с | FakeTLS | mt11.telehelp.one]
+   tg://proxy?server=135.126.94.137&port=443&secret=ee56942a3c0d461a249cb84099d3d73c716d7431312e74656c6568656c702e6f6e65
+   https://t.me/proxy?server=135.126.94.137&port=443&secret=ee56942a3c0d461a249cb84099d3d73c716d7431312e74656c6568656c702e6f6e65
+
+89. [391 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
+   tg://proxy?server=135.126.94.254&port=8443&secret=ee1bcb773581c1dda3ea34dea0705ac20b62726f777365722e79616e6465782e7275
+   https://t.me/proxy?server=135.126.94.254&port=8443&secret=ee1bcb773581c1dda3ea34dea0705ac20b62726f777365722e79616e6465782e7275
+
+90. [391 ms | 0.3 КБ/с | FakeTLS | mamasu88.tidelark.cc]
+   tg://proxy?server=135.126.94.51&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd206d616d61737538382e746964656c61726b2e6363
+   https://t.me/proxy?server=135.126.94.51&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd206d616d61737538382e746964656c61726b2e6363
+
+91. [391 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.63&port=443&secret=ee5af56d14a5e30c77bcf240e6bb6975b6706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.63&port=443&secret=ee5af56d14a5e30c77bcf240e6bb6975b6706574726f766963682e7275
+
+92. [391 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.63&port=443&secret=ee5af56d14a5e30c77bcf240e6bb6975b6706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.63&port=443&secret=ee5af56d14a5e30c77bcf240e6bb6975b6706574726f766963682e7275
+
+93. [392 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.11&port=443&secret=eea69ae64f46bab452c1cc0792c880af19706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.11&port=443&secret=eea69ae64f46bab452c1cc0792c880af19706574726f766963682e7275
+
+94. [392 ms | 0.3 КБ/с | FakeTLS | ozon.ru]
+   tg://proxy?server=135.126.94.191&port=8443&secret=ee30b31a38258841ebc8f64c7be4f6eb816f7a6f6e2e7275
+   https://t.me/proxy?server=135.126.94.191&port=8443&secret=ee30b31a38258841ebc8f64c7be4f6eb816f7a6f6e2e7275
+
+95. [392 ms | 0.3 КБ/с | FakeTLS | kasu10.tidelark.cc]
+   tg://proxy?server=135.126.94.49&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56b61737531302e746964656c61726b2e6363
+   https://t.me/proxy?server=135.126.94.49&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56b61737531302e746964656c61726b2e6363
+
+96. [392 ms | 0.3 КБ/с | FakeTLS | w2a.silkgalaxy.click]
+   tg://proxy?server=135.126.94.84&port=8443&secret=ee1f27bae6233ccf450d22d8689510512d7732612e73696c6b67616c6178792e636c69636b
+   https://t.me/proxy?server=135.126.94.84&port=8443&secret=ee1f27bae6233ccf450d22d8689510512d7732612e73696c6b67616c6178792e636c69636b
+
+97. [393 ms | 0.3 КБ/с | FakeTLS | rain.sorrelbay.xyz]
+   tg://proxy?server=135.126.94.191&port=443&secret=eeabbf933a938f8daa01aa18c13178fef97261696e2e736f7272656c6261792e78797a
+   https://t.me/proxy?server=135.126.94.191&port=443&secret=eeabbf933a938f8daa01aa18c13178fef97261696e2e736f7272656c6261792e78797a
+
+98. [393 ms | 0.3 КБ/с | FakeTLS | ozon.ru]
+   tg://proxy?server=135.126.94.254&port=8443&secret=ee1b23e2b8b77686e9178974a63cef7b786f7a6f6e2e7275
+   https://t.me/proxy?server=135.126.94.254&port=8443&secret=ee1b23e2b8b77686e9178974a63cef7b786f7a6f6e2e7275
+
+99. [393 ms | 0.3 КБ/с | FakeTLS | amber.heronglade.space]
+   tg://proxy?server=135.126.94.60&port=443&secret=ee33533a05e7be2f20824c163f61985faa616d6265722e6865726f6e676c6164652e7370616365
+   https://t.me/proxy?server=135.126.94.60&port=443&secret=ee33533a05e7be2f20824c163f61985faa616d6265722e6865726f6e676c6164652e7370616365
+
+100. [393 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.63&port=8443&secret=eeebf9726b89cc8ca940357d833f491a04706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.63&port=8443&secret=eeebf9726b89cc8ca940357d833f491a04706574726f766963682e7275
+
+101. [394 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.126&port=443&secret=ee9c38052c4750fa1cf98a9391caf3eb24706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.126&port=443&secret=ee9c38052c4750fa1cf98a9391caf3eb24706574726f766963682e7275
+
+102. [394 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.136&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.136&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+
+103. [394 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.60&port=8443&secret=ee6dfbca19c79d8962f0357e47140cdbdc706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.60&port=8443&secret=ee6dfbca19c79d8962f0357e47140cdbdc706574726f766963682e7275
+
+104. [394 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
+   tg://proxy?server=135.126.94.85&port=443&secret=ee827bb7e0257a090d747ba7dde413ab05786170692e6f7a6f6e2e7275
+   https://t.me/proxy?server=135.126.94.85&port=443&secret=ee827bb7e0257a090d747ba7dde413ab05786170692e6f7a6f6e2e7275
+
+105. [395 ms | 0.3 КБ/с | FakeTLS | onyx.paperteapot.com]
+   tg://proxy?server=135.126.94.124&port=443&secret=ee5f530c249f9033b788dfb76b2cdb19f66f6e79782e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.124&port=443&secret=ee5f530c249f9033b788dfb76b2cdb19f66f6e79782e7061706572746561706f742e636f6d
+
+106. [395 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
+   tg://proxy?server=135.126.94.136&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
+   https://t.me/proxy?server=135.126.94.136&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
+
+107. [395 ms | 0.3 КБ/с | FakeTLS | quilllunar.paperteapot.com]
+   tg://proxy?server=135.126.94.55&port=443&secret=eec1ab0b1065a44903830154f02147de257175696c6c6c756e61722e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.55&port=443&secret=eec1ab0b1065a44903830154f02147de257175696c6c6c756e61722e7061706572746561706f742e636f6d
+
+108. [395 ms | 0.3 КБ/с | FakeTLS | nepo38.tidelark.cc]
+   tg://proxy?server=193.23.213.178&port=443&secret=ee6ce7aa9636179a5f67366aaab4702a266e65706f33382e746964656c61726b2e6363
+   https://t.me/proxy?server=193.23.213.178&port=443&secret=ee6ce7aa9636179a5f67366aaab4702a266e65706f33382e746964656c61726b2e6363
+
+109. [396 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.126&port=443&secret=eea6765d2e85cb4496f4e0fd16b26b94c4706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.126&port=443&secret=eea6765d2e85cb4496f4e0fd16b26b94c4706574726f766963682e7275
+
+110. [396 ms | 0.3 КБ/с | FakeTLS | sun.paperteapot.com]
+   tg://proxy?server=135.126.94.228&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9473756e2e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.228&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9473756e2e7061706572746561706f742e636f6d
+
+111. [396 ms | 0.3 КБ/с | FakeTLS | juniper.dornavolt.com]
+   tg://proxy?server=135.126.94.55&port=8443&secret=ee1824afb26d32c106f78924c784be840d6a756e697065722e646f726e61766f6c742e636f6d
+   https://t.me/proxy?server=135.126.94.55&port=8443&secret=ee1824afb26d32c106f78924c784be840d6a756e697065722e646f726e61766f6c742e636f6d
+
+112. [396 ms | 0.3 КБ/с | FakeTLS | pine.velvetwindow.cc]
+   tg://proxy?server=135.126.94.75&port=8443&secret=ee0877c2baccb77b19fb8dac58c285320f70696e652e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.75&port=8443&secret=ee0877c2baccb77b19fb8dac58c285320f70696e652e76656c76657477696e646f772e6363
+
+113. [396 ms | 0.3 КБ/с | FakeTLS | drift.velvetwindow.cc]
+   tg://proxy?server=135.126.94.90&port=8443&secret=eec1ab0b1065a44903830154f02147de2564726966742e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.90&port=8443&secret=eec1ab0b1065a44903830154f02147de2564726966742e76656c76657477696e646f772e6363
+
+114. [396 ms | 0.3 КБ/с | FakeTLS | olive.brenktech.com]
+   tg://proxy?server=135.126.94.98&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e96f6c6976652e6272656e6b746563682e636f6d
+   https://t.me/proxy?server=135.126.94.98&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e96f6c6976652e6272656e6b746563682e636f6d
+
+115. [396 ms | 0.3 КБ/с | FakeTLS | avito.ru]
+   tg://proxy?server=193.23.213.241&port=443&secret=ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275
+   https://t.me/proxy?server=193.23.213.241&port=443&secret=ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275
+
+116. [397 ms | 0.3 КБ/с | FakeTLS | silverslate.dornavolt.com]
+   tg://proxy?server=135.126.94.124&port=8443&secret=ee1824afb26d32c106f78924c784be840d73696c766572736c6174652e646f726e61766f6c742e636f6d
+   https://t.me/proxy?server=135.126.94.124&port=8443&secret=ee1824afb26d32c106f78924c784be840d73696c766572736c6174652e646f726e61766f6c742e636f6d
+
+117. [397 ms | 0.3 КБ/с | FakeTLS | logato78.tidelark.cc]
+   tg://proxy?server=135.126.94.4&port=443&secret=eeb0a621aecd97816306c197d21a8bf47b6c6f6761746f37382e746964656c61726b2e6363
+   https://t.me/proxy?server=135.126.94.4&port=443&secret=eeb0a621aecd97816306c197d21a8bf47b6c6f6761746f37382e746964656c61726b2e6363
+
+118. [397 ms | 0.3 КБ/с | FakeTLS | mint.paperteapot.com]
+   tg://proxy?server=135.126.94.55&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946d696e742e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.55&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946d696e742e7061706572746561706f742e636f6d
+
+119. [397 ms | 0.3 КБ/с | FakeTLS | robin.valencaroast.com]
+   tg://proxy?server=135.126.94.63&port=8443&secret=ee375ea1c51c7006b9c3276f31e9f792b2726f62696e2e76616c656e6361726f6173742e636f6d
+   https://t.me/proxy?server=135.126.94.63&port=8443&secret=ee375ea1c51c7006b9c3276f31e9f792b2726f62696e2e76616c656e6361726f6173742e636f6d
+
+120. [398 ms | 0.3 КБ/с | FakeTLS | lagoon.dornavolt.com]
+   tg://proxy?server=135.126.94.124&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a6c61676f6f6e2e646f726e61766f6c742e636f6d
+   https://t.me/proxy?server=135.126.94.124&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a6c61676f6f6e2e646f726e61766f6c742e636f6d
+
+121. [398 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.126&port=8443&secret=ee0a717e9ba394eff63a9943ff11493cc2706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.126&port=8443&secret=ee0a717e9ba394eff63a9943ff11493cc2706574726f766963682e7275
+
+122. [398 ms | 0.3 КБ/с | FakeTLS | sun.brenktech.com]
+   tg://proxy?server=135.126.94.136&port=8443&secret=eea0ab0c4fecabe69d1f332d42db7ebcdf73756e2e6272656e6b746563682e636f6d
+   https://t.me/proxy?server=135.126.94.136&port=8443&secret=eea0ab0c4fecabe69d1f332d42db7ebcdf73756e2e6272656e6b746563682e636f6d
+
+123. [398 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.191&port=443&secret=eeabbf933a938f8daa01aa18c13178fef9706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.191&port=443&secret=eeabbf933a938f8daa01aa18c13178fef9706574726f766963682e7275
+
+124. [398 ms | 0.3 КБ/с | FakeTLS | light.dornavolt.com]
+   tg://proxy?server=135.126.94.55&port=8443&secret=eeb32a4da1a52cd42d3de28cae63312e456c696768742e646f726e61766f6c742e636f6d
+   https://t.me/proxy?server=135.126.94.55&port=8443&secret=eeb32a4da1a52cd42d3de28cae63312e456c696768742e646f726e61766f6c742e636f6d
+
+125. [398 ms | 0.3 КБ/с | FakeTLS | azure.kelpmoor.xyz]
+   tg://proxy?server=135.126.94.63&port=443&secret=eee2c5518fbe2912afd486461741874a54617a7572652e6b656c706d6f6f722e78797a
+   https://t.me/proxy?server=135.126.94.63&port=443&secret=eee2c5518fbe2912afd486461741874a54617a7572652e6b656c706d6f6f722e78797a
+
+126. [398 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.70&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.70&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+
+127. [398 ms | 0.3 КБ/с | FakeTLS | mt11.telehelp.one]
+   tg://proxy?server=193.23.212.187&port=443&secret=ee56942a3c0d461a249cb84099d3d73c716d7431312e74656c6568656c702e6f6e65
+   https://t.me/proxy?server=193.23.212.187&port=443&secret=ee56942a3c0d461a249cb84099d3d73c716d7431312e74656c6568656c702e6f6e65
+
+128. [399 ms | 0.3 КБ/с | FakeTLS | ozon.ru]
+   tg://proxy?server=135.126.94.126&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac6f7a6f6e2e7275
+   https://t.me/proxy?server=135.126.94.126&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac6f7a6f6e2e7275
+
+129. [399 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
    tg://proxy?server=135.126.94.191&port=8443&secret=ee5af56d14a5e30c77bcf240e6bb6975b6786170692e6f7a6f6e2e7275
    https://t.me/proxy?server=135.126.94.191&port=8443&secret=ee5af56d14a5e30c77bcf240e6bb6975b6786170692e6f7a6f6e2e7275
 
-196. [481 ms | 0.3 КБ/с | FakeTLS | tokane46.tidelark.cc]
-   tg://proxy?server=135.126.94.49&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd20746f6b616e6534362e746964656c61726b2e6363
-   https://t.me/proxy?server=135.126.94.49&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd20746f6b616e6534362e746964656c61726b2e6363
+130. [399 ms | 0.3 КБ/с | FakeTLS | leloto39.mosswren.vip]
+   tg://proxy?server=135.126.94.223&port=443&secret=ee920a4026fcc79354d87c30db9280e5786c656c6f746f33392e6d6f73737772656e2e766970
+   https://t.me/proxy?server=135.126.94.223&port=443&secret=ee920a4026fcc79354d87c30db9280e5786c656c6f746f33392e6d6f73737772656e2e766970
 
-197. [481 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
+131. [399 ms | 0.3 КБ/с | FakeTLS | ottercedar.paperteapot.com]
+   tg://proxy?server=135.126.94.228&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f7474657263656461722e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.228&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f7474657263656461722e7061706572746561706f742e636f6d
+
+132. [399 ms | 0.3 КБ/с | FakeTLS | rain.paperteapot.com]
+   tg://proxy?server=135.126.94.28&port=443&secret=eed09fb30e9ba945e3eb272875413c8c947261696e2e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.28&port=443&secret=eed09fb30e9ba945e3eb272875413c8c947261696e2e7061706572746561706f742e636f6d
+
+133. [399 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.60&port=443&secret=ee104dfe5da09d676c233f72e6d8daaef4706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.60&port=443&secret=ee104dfe5da09d676c233f72e6d8daaef4706574726f766963682e7275
+
+134. [399 ms | 0.3 КБ/с | FakeTLS | fable.paperteapot.com]
+   tg://proxy?server=135.126.94.75&port=443&secret=ee1450a7ccbe93c8527fda1cb3541f129b6661626c652e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.75&port=443&secret=ee1450a7ccbe93c8527fda1cb3541f129b6661626c652e7061706572746561706f742e636f6d
+
+135. [399 ms | 0.3 КБ/с | FakeTLS | coral.velvetwindow.cc]
+   tg://proxy?server=135.126.94.90&port=8443&secret=ee33533a05e7be2f20824c163f61985faa636f72616c2e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.90&port=8443&secret=ee33533a05e7be2f20824c163f61985faa636f72616c2e76656c76657477696e646f772e6363
+
+136. [399 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
+   tg://proxy?server=135.126.94.98&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
+   https://t.me/proxy?server=135.126.94.98&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
+
+137. [399 ms | 0.3 КБ/с | FakeTLS | rade94.tidelark.cc]
+   tg://proxy?server=193.23.213.19&port=443&secret=ee214011ba04108a7b1836df3a5e918b3b7261646539342e746964656c61726b2e6363
+   https://t.me/proxy?server=193.23.213.19&port=443&secret=ee214011ba04108a7b1836df3a5e918b3b7261646539342e746964656c61726b2e6363
+
+138. [400 ms | 0.3 КБ/с | FakeTLS | sun.velvetwindow.cc]
+   tg://proxy?server=135.126.94.124&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9473756e2e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.124&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9473756e2e76656c76657477696e646f772e6363
+
+139. [400 ms | 0.3 КБ/с | FakeTLS | dunelumen.velvetwindow.cc]
+   tg://proxy?server=135.126.94.124&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9464756e656c756d656e2e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.124&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9464756e656c756d656e2e76656c76657477696e646f772e6363
+
+140. [400 ms | 0.3 КБ/с | FakeTLS | feed.telehelp.one]
+   tg://proxy?server=135.126.94.22&port=443&secret=eef22675c689a74cb5ae135bd0732ee614666565642e74656c6568656c702e6f6e65
+   https://t.me/proxy?server=135.126.94.22&port=443&secret=eef22675c689a74cb5ae135bd0732ee614666565642e74656c6568656c702e6f6e65
+
+141. [400 ms | 0.3 КБ/с | FakeTLS | star.valencaroast.com]
+   tg://proxy?server=135.126.94.63&port=8443&secret=ee83ea5cdece6c69c66f88fe2e71bd0b2c737461722e76616c656e6361726f6173742e636f6d
+   https://t.me/proxy?server=135.126.94.63&port=8443&secret=ee83ea5cdece6c69c66f88fe2e71bd0b2c737461722e76616c656e6361726f6173742e636f6d
+
+142. [400 ms | 0.3 КБ/с | FakeTLS | dune.velvetwindow.cc]
+   tg://proxy?server=135.126.94.90&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9464756e652e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.90&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9464756e652e76656c76657477696e646f772e6363
+
+143. [400 ms | 0.3 КБ/с | FakeTLS | gavi88.mosswren.vip]
+   tg://proxy?server=193.23.213.134&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56761766938382e6d6f73737772656e2e766970
+   https://t.me/proxy?server=193.23.213.134&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56761766938382e6d6f73737772656e2e766970
+
+144. [400 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
+   tg://proxy?server=193.23.213.184&port=443&secret=eecfa453767a4b15622b61914eced5705164726976652e676f6f676c652e636f6d
+   https://t.me/proxy?server=193.23.213.184&port=443&secret=eecfa453767a4b15622b61914eced5705164726976652e676f6f676c652e636f6d
+
+145. [401 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
+   tg://proxy?server=135.126.94.126&port=443&secret=ee302cabde68f0b8c57ca48b73072cd276786170692e6f7a6f6e2e7275
+   https://t.me/proxy?server=135.126.94.126&port=443&secret=ee302cabde68f0b8c57ca48b73072cd276786170692e6f7a6f6e2e7275
+
+146. [401 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
+   tg://proxy?server=135.126.94.136&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
+   https://t.me/proxy?server=135.126.94.136&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d
+
+147. [401 ms | 0.3 КБ/с | FakeTLS | avito.ru]
+   tg://proxy?server=135.126.94.191&port=443&secret=ee6fcf868535df2309ee2f6ea5a6563ef9617669746f2e7275
+   https://t.me/proxy?server=135.126.94.191&port=443&secret=ee6fcf868535df2309ee2f6ea5a6563ef9617669746f2e7275
+
+148. [401 ms | 0.3 КБ/с | FakeTLS | nectar.paperteapot.com]
+   tg://proxy?server=135.126.94.75&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946e65637461722e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.75&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946e65637461722e7061706572746561706f742e636f6d
+
+149. [401 ms | 0.3 КБ/с | FakeTLS | gavi88.mosswren.vip]
+   tg://proxy?server=193.23.212.229&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56761766938382e6d6f73737772656e2e766970
+   https://t.me/proxy?server=193.23.212.229&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56761766938382e6d6f73737772656e2e766970
+
+150. [401 ms | 0.3 КБ/с | FakeTLS | mobile.prxtg.top]
+   tg://proxy?server=193.23.213.127&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
+   https://t.me/proxy?server=193.23.213.127&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
+
+151. [401 ms | 0.3 КБ/с | FakeTLS | vima78.tidelark.cc]
+   tg://proxy?server=193.23.213.178&port=443&secret=eeb0a621aecd97816306c197d21a8bf47b76696d6137382e746964656c61726b2e6363
+   https://t.me/proxy?server=193.23.213.178&port=443&secret=eeb0a621aecd97816306c197d21a8bf47b76696d6137382e746964656c61726b2e6363
+
+152. [402 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.123&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.123&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+
+153. [402 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
+   tg://proxy?server=135.126.94.253&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
+   https://t.me/proxy?server=135.126.94.253&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275
+
+154. [403 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
+   tg://proxy?server=135.126.94.126&port=8443&secret=eef17c22a56cac8bd46d12b91f8f9e102f62726f777365722e79616e6465782e7275
+   https://t.me/proxy?server=135.126.94.126&port=8443&secret=eef17c22a56cac8bd46d12b91f8f9e102f62726f777365722e79616e6465782e7275
+
+155. [403 ms | 0.3 КБ/с | FakeTLS | palm.kelpmoor.xyz]
+   tg://proxy?server=135.126.94.254&port=8443&secret=eeabbf933a938f8daa01aa18c13178fef970616c6d2e6b656c706d6f6f722e78797a
+   https://t.me/proxy?server=135.126.94.254&port=8443&secret=eeabbf933a938f8daa01aa18c13178fef970616c6d2e6b656c706d6f6f722e78797a
+
+156. [403 ms | 0.3 КБ/с | FakeTLS | maple.velvetwindow.cc]
+   tg://proxy?server=135.126.94.55&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946d61706c652e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.55&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946d61706c652e76656c76657477696e646f772e6363
+
+157. [403 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.98&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.98&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+
+158. [403 ms | 0.3 КБ/с | FakeTLS | mimizo19.tidelark.cc]
+   tg://proxy?server=193.23.212.110&port=443&secret=ee6ce7aa9636179a5f67366aaab4702a266d696d697a6f31392e746964656c61726b2e6363
+   https://t.me/proxy?server=193.23.212.110&port=443&secret=ee6ce7aa9636179a5f67366aaab4702a266d696d697a6f31392e746964656c61726b2e6363
+
+159. [403 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
+   tg://proxy?server=193.23.212.77&port=443&secret=ee616cf892574b078aab3f73e63b8b7df4786170692e6f7a6f6e2e7275
+   https://t.me/proxy?server=193.23.212.77&port=443&secret=ee616cf892574b078aab3f73e63b8b7df4786170692e6f7a6f6e2e7275
+
+160. [404 ms | 0.3 КБ/с | FakeTLS | autumn.dornavolt.com]
+   tg://proxy?server=135.126.94.124&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a617574756d6e2e646f726e61766f6c742e636f6d
+   https://t.me/proxy?server=135.126.94.124&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a617574756d6e2e646f726e61766f6c742e636f6d
+
+161. [404 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
+   tg://proxy?server=135.126.94.126&port=8443&secret=ee827bb7e0257a090d747ba7dde413ab0562726f777365722e79616e6465782e7275
+   https://t.me/proxy?server=135.126.94.126&port=8443&secret=ee827bb7e0257a090d747ba7dde413ab0562726f777365722e79616e6465782e7275
+
+162. [404 ms | 0.3 КБ/с | FakeTLS | avito.ru]
+   tg://proxy?server=135.126.94.191&port=8443&secret=eee2c5518fbe2912afd486461741874a54617669746f2e7275
+   https://t.me/proxy?server=135.126.94.191&port=8443&secret=eee2c5518fbe2912afd486461741874a54617669746f2e7275
+
+163. [404 ms | 0.3 КБ/с | FakeTLS | avito.ru]
+   tg://proxy?server=135.126.94.63&port=8443&secret=ee7f5e771494e85b136c03fd8ed176b77b617669746f2e7275
+   https://t.me/proxy?server=135.126.94.63&port=8443&secret=ee7f5e771494e85b136c03fd8ed176b77b617669746f2e7275
+
+164. [404 ms | 0.3 КБ/с | FakeTLS | ozon.ru]
+   tg://proxy?server=135.126.94.63&port=8443&secret=ee2a72fc96a918d760d68fa48783cb17fe6f7a6f6e2e7275
+   https://t.me/proxy?server=135.126.94.63&port=8443&secret=ee2a72fc96a918d760d68fa48783cb17fe6f7a6f6e2e7275
+
+165. [404 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
+   tg://proxy?server=135.126.94.85&port=8443&secret=ee302cabde68f0b8c57ca48b73072cd27662726f777365722e79616e6465782e7275
+   https://t.me/proxy?server=135.126.94.85&port=8443&secret=ee302cabde68f0b8c57ca48b73072cd27662726f777365722e79616e6465782e7275
+
+166. [404 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
+   tg://proxy?server=135.126.95.125&port=443&secret=ee477ccce74a28c13a2ef6ec9e01510c3164726976652e676f6f676c652e636f6d
+   https://t.me/proxy?server=135.126.95.125&port=443&secret=ee477ccce74a28c13a2ef6ec9e01510c3164726976652e676f6f676c652e636f6d
+
+167. [404 ms | 0.3 КБ/с | FakeTLS | milo44.mosswren.vip]
+   tg://proxy?server=193.23.212.229&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6d696c6f34342e6d6f73737772656e2e766970
+   https://t.me/proxy?server=193.23.212.229&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6d696c6f34342e6d6f73737772656e2e766970
+
+168. [404 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
+   tg://proxy?server=193.23.213.135&port=8443&secret=ee69ddd419c3b2269c2959013a2265f734786170692e6f7a6f6e2e7275
+   https://t.me/proxy?server=193.23.213.135&port=8443&secret=ee69ddd419c3b2269c2959013a2265f734786170692e6f7a6f6e2e7275
+
+169. [404 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
+   tg://proxy?server=193.23.213.145&port=443&secret=eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d
+   https://t.me/proxy?server=193.23.213.145&port=443&secret=eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d
+
+170. [404 ms | 0.3 КБ/с | FakeTLS | tozo31.tidelark.cc]
+   tg://proxy?server=193.23.213.19&port=443&secret=ee9267d78681726d5ff1bf826b750ba4ba746f7a6f33312e746964656c61726b2e6363
+   https://t.me/proxy?server=193.23.213.19&port=443&secret=ee9267d78681726d5ff1bf826b750ba4ba746f7a6f33312e746964656c61726b2e6363
+
+171. [404 ms | 0.3 КБ/с | FakeTLS | ams2.tlgfast.com]
+   tg://proxy?server=51.158.213.119&port=443&secret=ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d
+   https://t.me/proxy?server=51.158.213.119&port=443&secret=ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d
+
+172. [405 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.101&port=443&secret=ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.101&port=443&secret=ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275
+
+173. [405 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
    tg://proxy?server=135.126.94.51&port=443&secret=ee33e69fd218748e738b564b82cabecf47786170692e6f7a6f6e2e7275
    https://t.me/proxy?server=135.126.94.51&port=443&secret=ee33e69fd218748e738b564b82cabecf47786170692e6f7a6f6e2e7275
 
-198. [481 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
-   tg://proxy?server=193.23.212.119&port=443&secret=ee557d91e76213a83d8dabcca1014d4ea964726976652e676f6f676c652e636f6d
-   https://t.me/proxy?server=193.23.212.119&port=443&secret=ee557d91e76213a83d8dabcca1014d4ea964726976652e676f6f676c652e636f6d
+174. [405 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.85&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.85&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9706574726f766963682e7275
 
-199. [481 ms | 0.3 КБ/с | FakeTLS | medium.telehelp.top]
-   tg://proxy?server=193.23.213.22&port=443&secret=eeea7500a9c0f0ea17067f675842aeb1cb6d656469756d2e74656c6568656c702e746f70
-   https://t.me/proxy?server=193.23.213.22&port=443&secret=eeea7500a9c0f0ea17067f675842aeb1cb6d656469756d2e74656c6568656c702e746f70
+175. [405 ms | 0.3 КБ/с | FakeTLS | drive.google.com]
+   tg://proxy?server=193.23.213.127&port=443&secret=ee6dd72a6f4ad06b2439db0389237e417364726976652e676f6f676c652e636f6d
+   https://t.me/proxy?server=193.23.213.127&port=443&secret=ee6dd72a6f4ad06b2439db0389237e417364726976652e676f6f676c652e636f6d
 
-200. [482 ms | 0.3 КБ/с | FakeTLS | dune.velvetwindow.cc]
-   tg://proxy?server=135.126.94.228&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9464756e652e76656c76657477696e646f772e6363
-   https://t.me/proxy?server=135.126.94.228&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9464756e652e76656c76657477696e646f772e6363
+176. [406 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.11&port=443&secret=ee104dfe5da09d676c233f72e6d8daaef4706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.11&port=443&secret=ee104dfe5da09d676c233f72e6d8daaef4706574726f766963682e7275
+
+177. [406 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.175&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.175&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c706574726f766963682e7275
+
+178. [406 ms | 0.3 КБ/с | FakeTLS | mami99.birchquay.xyz]
+   tg://proxy?server=193.23.213.19&port=443&secret=ee920a4026fcc79354d87c30db9280e5786d616d6939392e6269726368717561792e78797a
+   https://t.me/proxy?server=193.23.213.19&port=443&secret=ee920a4026fcc79354d87c30db9280e5786d616d6939392e6269726368717561792e78797a
+
+179. [407 ms | 0.3 КБ/с | FakeTLS | avito.ru]
+   tg://proxy?server=135.126.94.126&port=8443&secret=eee38448c7e07ec8d42dfb2ca4d668b790617669746f2e7275
+   https://t.me/proxy?server=135.126.94.126&port=8443&secret=eee38448c7e07ec8d42dfb2ca4d668b790617669746f2e7275
+
+180. [407 ms | 0.3 КБ/с | FakeTLS | tokane46.tidelark.cc]
+   tg://proxy?server=135.126.94.49&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd20746f6b616e6534362e746964656c61726b2e6363
+   https://t.me/proxy?server=135.126.94.49&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd20746f6b616e6534362e746964656c61726b2e6363
+
+181. [407 ms | 0.3 КБ/с | FakeTLS | letosu66.tidelark.cc]
+   tg://proxy?server=135.126.94.49&port=443&secret=eecd7b5204a28b47f7cc34c673574336086c65746f737536362e746964656c61726b2e6363
+   https://t.me/proxy?server=135.126.94.49&port=443&secret=eecd7b5204a28b47f7cc34c673574336086c65746f737536362e746964656c61726b2e6363
+
+182. [407 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.51&port=8443&secret=ee34fc0a2b54d93b1e88de37d5a16a6d31706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.51&port=8443&secret=ee34fc0a2b54d93b1e88de37d5a16a6d31706574726f766963682e7275
+
+183. [407 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
+   tg://proxy?server=135.126.94.60&port=443&secret=ee251f38427f89013b28f9114a754ee704786170692e6f7a6f6e2e7275
+   https://t.me/proxy?server=135.126.94.60&port=443&secret=ee251f38427f89013b28f9114a754ee704786170692e6f7a6f6e2e7275
+
+184. [407 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
+   tg://proxy?server=135.126.94.85&port=443&secret=eed9f17e3daed2eba291d36ea30d9aded862726f777365722e79616e6465782e7275
+   https://t.me/proxy?server=135.126.94.85&port=443&secret=eed9f17e3daed2eba291d36ea30d9aded862726f777365722e79616e6465782e7275
+
+185. [407 ms | 0.3 КБ/с | FakeTLS | lezony32.mosswren.vip]
+   tg://proxy?server=191.44.90.158&port=443&secret=ee14697011e0c73f03e95d7b6919a2252b6c657a6f6e7933322e6d6f73737772656e2e766970
+   https://t.me/proxy?server=191.44.90.158&port=443&secret=ee14697011e0c73f03e95d7b6919a2252b6c657a6f6e7933322e6d6f73737772656e2e766970
+
+186. [408 ms | 0.3 КБ/с | FakeTLS | browser.yandex.ru]
+   tg://proxy?server=135.126.94.175&port=443&secret=eee2c5518fbe2912afd486461741874a5462726f777365722e79616e6465782e7275
+   https://t.me/proxy?server=135.126.94.175&port=443&secret=eee2c5518fbe2912afd486461741874a5462726f777365722e79616e6465782e7275
+
+187. [408 ms | 0.3 КБ/с | FakeTLS | light.velvetwindow.cc]
+   tg://proxy?server=135.126.94.228&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946c696768742e76656c76657477696e646f772e6363
+   https://t.me/proxy?server=135.126.94.228&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946c696768742e76656c76657477696e646f772e6363
+
+188. [408 ms | 0.3 КБ/с | FakeTLS | avito.ru]
+   tg://proxy?server=135.126.94.254&port=443&secret=ee4de8688eb87423566f7282cf0fa95452617669746f2e7275
+   https://t.me/proxy?server=135.126.94.254&port=443&secret=ee4de8688eb87423566f7282cf0fa95452617669746f2e7275
+
+189. [408 ms | 0.3 КБ/с | FakeTLS | nevi67.mosswren.vip]
+   tg://proxy?server=191.44.90.158&port=443&secret=eea02849a55daccdc7f7a05691b7ef7cd16e65766936372e6d6f73737772656e2e766970
+   https://t.me/proxy?server=191.44.90.158&port=443&secret=eea02849a55daccdc7f7a05691b7ef7cd16e65766936372e6d6f73737772656e2e766970
+
+190. [409 ms | 0.3 КБ/с | FakeTLS | tokane46.tidelark.cc]
+   tg://proxy?server=135.126.94.121&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd20746f6b616e6534362e746964656c61726b2e6363
+   https://t.me/proxy?server=135.126.94.121&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd20746f6b616e6534362e746964656c61726b2e6363
+
+191. [409 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.123&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.123&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+
+192. [409 ms | 0.3 КБ/с | FakeTLS | avito.ru]
+   tg://proxy?server=135.126.94.126&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275
+   https://t.me/proxy?server=135.126.94.126&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275
+
+193. [409 ms | 0.3 КБ/с | FakeTLS | figflora.brenktech.com]
+   tg://proxy?server=135.126.94.136&port=8443&secret=eed5333365c13229e0cc6430700259fb16666967666c6f72612e6272656e6b746563682e636f6d
+   https://t.me/proxy?server=135.126.94.136&port=8443&secret=eed5333365c13229e0cc6430700259fb16666967666c6f72612e6272656e6b746563682e636f6d
+
+194. [409 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.175&port=8443&secret=eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.175&port=8443&secret=eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275
+
+195. [409 ms | 0.3 КБ/с | FakeTLS | spark.paperteapot.com]
+   tg://proxy?server=135.126.94.228&port=443&secret=ee33533a05e7be2f20824c163f61985faa737061726b2e7061706572746561706f742e636f6d
+   https://t.me/proxy?server=135.126.94.228&port=443&secret=ee33533a05e7be2f20824c163f61985faa737061726b2e7061706572746561706f742e636f6d
+
+196. [409 ms | 0.3 КБ/с | FakeTLS | xapi.ozon.ru]
+   tg://proxy?server=135.126.94.51&port=443&secret=eea4a5485d284eb7d8f22ce0fa98c199c9786170692e6f7a6f6e2e7275
+   https://t.me/proxy?server=135.126.94.51&port=443&secret=eea4a5485d284eb7d8f22ce0fa98c199c9786170692e6f7a6f6e2e7275
+
+197. [409 ms | 0.3 КБ/с | FakeTLS | avito.ru]
+   tg://proxy?server=135.126.94.63&port=443&secret=eee788e53ce009b9fbd93be151fb3c9667617669746f2e7275
+   https://t.me/proxy?server=135.126.94.63&port=443&secret=eee788e53ce009b9fbd93be151fb3c9667617669746f2e7275
+
+198. [409 ms | 0.3 КБ/с | FakeTLS | petrovich.ru]
+   tg://proxy?server=135.126.94.98&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+   https://t.me/proxy?server=135.126.94.98&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+
+199. [409 ms | 0.3 КБ/с | FakeTLS | ripo43.mosswren.vip]
+   tg://proxy?server=191.44.90.158&port=443&secret=eecd7b5204a28b47f7cc34c673574336087269706f34332e6d6f73737772656e2e766970
+   https://t.me/proxy?server=191.44.90.158&port=443&secret=eecd7b5204a28b47f7cc34c673574336087269706f34332e6d6f73737772656e2e766970
+
+200. [409 ms | 0.3 КБ/с | FakeTLS | gazo19.mosswren.vip]
+   tg://proxy?server=193.23.212.229&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d67617a6f31392e6d6f73737772656e2e766970
+   https://t.me/proxy?server=193.23.212.229&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d67617a6f31392e6d6f73737772656e2e766970
